@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SubLingo プライバシーポリシー | 株式会社PIVOT＆QUEST</title>
+<link rel="canonical" href="https://p-quest.com/sublingo-privacy.html">
+<link rel="icon" href="/favicon.svg">
+<style>
+body{max-width:52rem;margin:auto;padding:1.5rem clamp(1rem,4vw,3rem) 4rem;font:1rem/1.8 system-ui,sans-serif;color:#182236;background:#fafcfd;overflow-wrap:anywhere}
+a{color:#254880;text-underline-offset:.22em}nav,footer{padding:1rem 0;border-bottom:1px solid #cbd5dd}
+h1,h2,h3{line-height:1.4}h1{margin-top:2rem}h2{margin-top:3rem;border-top:1px solid #cbd5dd;padding-top:1.5rem}h3{margin-top:2rem}
+li{margin:.45rem 0}ul,ol{padding-inline-start:1.5rem}footer{margin-top:2rem}
+</style>
+</head><body>
+<nav><a href="/sublingo.html">SubLingo 商品ページ</a></nav>
+<main>
+<h1>SubLingo プライバシーポリシー</h1>
+<p>株式会社PIVOT＆QUESTが提供するChrome拡張機能「SubLingo」の利用者情報の取り扱いについて説明します。</p>
+<p>最終更新日 / Last updated: <time datetime="2026-11-29">2026-11-29</time> · <a href="#english" lang="en">Read in English</a></p>
+<section><h2>日本語</h2>
+<h3 id="section">1. 収集および保存するデータ</h3>
+<p>本拡張機能は、ユーザーの個人情報（氏名、住所、閲覧履歴全体、認証パスワードなど）を独自サーバーへ自動収集・蓄積することはありません。以下のデータはユーザー自身のブラウザ領域にのみ保存されます。</p>
+<ul>
+<li><strong>ブラウザ内ローカル領域（<code>chrome.storage.local</code>）</strong>
+<ul>
+<li>拡張機能の表示設定（言語設定、フォントサイズ、字幕位置、ぼかし設定、逆翻訳設定など）</li>
+<li>ユーザー自身が設定画面に入力した Gemini API キーおよび選択モデル（明示的に削除した状態フラグを含む）</li>
+<li>ユーザー自身が「⭐ 保存」ボタンで保存した単語・セリフ・動画タイトル・再生時刻・タイムスタンプ付き動画ジャンプURL（単語帳の保存に伴う外部送信はありません）</li>
+<li>無料版における1日あたりの AI 詳細解説利用回数カウント</li>
+<li>ExtensionPay のライセンス状態および端末識別キー</li>
+</ul>
+</li>
+<li><strong>Chrome 同期領域（<code>chrome.storage.sync</code>）</strong>
+<ul>
+<li>ユーザーが Google アカウントで Chrome 同期を有効にしている場合、端末間で設定を維持するために Gemini API キー・使用モデル・キー削除状態、および ExtensionPay の端末識別キーが Chrome の同期ストレージへ保存される場合があります（拡張機能開発者の独自サーバーへは送信されません）。</li>
+</ul>
+</li>
+</ul>
+<h3 id="section-1">2. 外部サービスとの通信について</h3>
+<p>本拡張機能は、機能提供のために必要な最小限の範囲でのみ、以下の外部サービスへデータを送信します。</p>
+<ol>
+<li><strong>Google 翻訳（<code>translate.googleapis.com</code>）</strong>
+<ul>
+<li>再生中の動画字幕テキストおよびユーザーがホバー・選択した単語や英文を、翻訳および辞書意味取得のために送信します。</li>
+</ul>
+</li>
+<li><strong>Google Gemini API（<code>generativelanguage.googleapis.com</code>）</strong>
+<ul>
+<li>ユーザーが自身の Gemini API キー（BYOK）を登録した場合にのみ通信します。</li>
+<li>主に、ユーザーがホバーした単語とその前後のセリフ（またはWeb上で選択した英文）を文脈に合わせた翻訳・文法解説生成のために送信します（無料版は1日10回まで、Pro版は無制限）。</li>
+<li>また、Google 翻訳の複数エンドポイントがすべて応答不能・失敗した場合のフォールバック（代替翻訳）に限り、再生中の字幕テキストを翻訳のために送信することがあります。この代替翻訳は1日10回の単語解説枠とは別枠でユーザー自身の Gemini API 利用枠を消費します（Gemini API キーを空にして保存すれば一切送信されません）。</li>
+</ul>
+</li>
+<li><strong>ExtensionPay / Stripe（<code>extensionpay.com</code>）</strong>
+<ul>
+<li>Proプランの購入、別端末からの購入復元ログイン（<code>/reactivate</code>）、および起動時・ポップアップ表示時・状態更新時のライセンス有効性・失効確認のために通信します。クレジットカード情報等は Stripe により安全に処理され、本拡張機能側で保持することはありません。</li>
+</ul>
+</li>
+<li><strong>字幕検索サイトへのリンク（Google 検索・opensubtitles.org）</strong>
+<ul>
+<li>動画上の「🔍 字幕を探す」パネルで利用者が検索ボタンを押したときに限り、利用者が確認・編集した作品名を含む検索URLを新しいタブで開きます。拡張機能が作品名や検索結果を自動送信・自動取得・自動ダウンロードすることはありません。</li>
+</ul>
+</li>
+</ol>
+<h3 id="section-2">3. データの第三者提供・販売の禁止</h3>
+<p>本拡張機能は、取得または処理したいかなるユーザーデータも、第三者へ販売、貸与、または広告ターゲティング・信用調査等の目的外で利用・共有することはありません。</p>
+<h3 id="section-3">4. データの削除方法</h3>
+<p>データの種別に応じて、以下の方法でいつでも削除できます。</p>
+<ul>
+<li><strong>保存した単語帳のみ削除</strong>：ポップアップ画面の単語帳セクションにある「🗑 全削除」ボタン（または個別削除 <code>×</code> ボタン）で削除できます。</li>
+<li><strong>Gemini API キーの削除</strong>：ポップアップ画面の「Gemini API 設定」で API キー欄を空にして「設定を保存」を押すと、ローカル領域から直ちに削除され、Chrome 同期が有効かつ通信可能な場合は同期領域へも削除状態を反映します。同期領域への書き込みが一時的に失敗した場合はポップアップ画面へエラーを通知し、ローカルの削除状態（更新世代）を保持して古いキーの自動復活を防ぎ、次回同期可能時に再反映します。</li>
+<li><strong>すべての設定・ライセンス情報の完全削除</strong>：Chrome の拡張機能管理画面から本拡張機能をアンインストールするか、ブラウザの拡張機能データ消去を行ってください。</li>
+</ul>
+<h3 id="section-4">5. お問い合わせ</h3>
+<p>株式会社PIVOT＆QUESTの窓口 <a href="mailto:info@p-quest.com">info@p-quest.com</a> までご連絡ください。</p>
+
+</section>
+<section id="english" lang="en"><h2>SubLingo Privacy Policy</h2>
+<h3 id="data-collection-and-storage">1. Data Collection and Storage</h3>
+<p>SubLingo (&quot;the Extension&quot;) does not collect, track, or store your browsing history or personal data on any developer-owned server. Data is stored only in Chrome's extension storage areas:</p>
+<ul>
+<li><strong>Local Browser Storage (<code>chrome.storage.local</code>)</strong>:
+<ul>
+<li>Extension preferences (UI/translation language, font size, subtitle height, blur mode, back-translation toggle, etc.)</li>
+<li>Your personal Gemini API key, chosen model, and explicit deletion state (only if you choose to enter one)</li>
+<li>Vocabulary words, context sentences, video titles, timestamps, and timestamped video links you explicitly save with the Save button. Saving vocabulary keeps these entries on your device without transmitting them externally.</li>
+<li>Daily free AI explanation usage counter</li>
+<li>ExtensionPay license status and installation key</li>
+</ul>
+</li>
+<li><strong>Chrome Sync Storage (<code>chrome.storage.sync</code>)</strong>:
+<ul>
+<li>If you use Chrome Sync signed into your Google account, your Gemini API key, chosen model, explicit deletion state, and ExtensionPay installation key may be backed up via Chrome Sync to persist settings across browser profiles/reloads. None of this data is ever sent to a developer server.</li>
+</ul>
+</li>
+</ul>
+<h3 id="external-network-requests">2. External Network Requests</h3>
+<p>To perform its core translation and licensing functions, the Extension transmits data only when needed to the following endpoints:</p>
+<ol>
+<li><strong>Google Translate (<code>translate.googleapis.com</code>)</strong>: Sends active video subtitle lines or user-hovered/selected words and phrases solely to retrieve translations and dictionary definitions.</li>
+<li><strong>Google Gemini API (<code>generativelanguage.googleapis.com</code>)</strong>: Used only when you configure your own Gemini API key (BYOK):
+<ul>
+<li>Sends the hovered word and its surrounding subtitle sentence (or selected web text) to generate contextual explanations (Free: up to 10/day; Pro: unlimited).</li>
+<li>As a fallback only when all Google Translate endpoints fail, active subtitle text may be sent to Gemini for subtitle translation. This fallback uses your own Gemini API quota independently from the 10/day explanation counter. Leaving the Gemini API key empty disables all requests to Gemini.</li>
+</ul>
+</li>
+<li><strong>ExtensionPay / Stripe (<code>extensionpay.com</code>)</strong>: Used when upgrading to Pro, restoring a purchase on another browser/device (<code>/reactivate</code>), and checking active/expired license status on startup, popup open, or manual refresh. Payment details are securely processed by Stripe; this Extension never collects or stores credit card information.</li>
+<li><strong>Subtitle search site links (Google Search, opensubtitles.org)</strong>: Only when you click a search button in the &quot;🔍 Find subtitles&quot; panel on the video, a search URL containing the title you reviewed/edited opens in a new tab. The Extension never sends titles automatically, never fetches search results, and never downloads subtitle files on its own.</li>
+</ol>
+<h3 id="no-sale-or-unauthorized-sharing-of-data">3. No Sale or Unauthorized Sharing of Data</h3>
+<p>We do not sell, rent, transfer, or use any user data for advertising, profiling, or unrelated purposes, in strict compliance with the Chrome Web Store User Data Policy (including Limited Use requirements).</p>
+<h3 id="data-deletion">4. Data Deletion</h3>
+<p>You can delete your data at any time by scope:</p>
+<ul>
+<li><strong>Saved vocabulary only</strong>: Use the &quot;Clear All&quot; button (or per-item <code>×</code> button) in the Saved Vocabulary section of the popup.</li>
+<li><strong>Gemini API key</strong>: Clear the Gemini API key input field and click &quot;Save Settings&quot; to immediately delete the key from local storage and propagate the deletion to Chrome Sync storage when Chrome Sync is enabled and reachable. If writing to Chrome Sync temporarily fails, the popup displays an error notice while keeping the versioned deleted state locally (preventing the old key from resurrecting) and retries syncing on the next sync-enabled read.</li>
+<li><strong>All settings and license data</strong>: Uninstall the Extension from Chrome or clear the extension's storage data in your browser settings.</li>
+</ul>
+
+<h3>5. Contact</h3><p>For privacy questions, contact PIVOT &amp; QUEST Inc. at <a href="mailto:info@p-quest.com">info@p-quest.com</a>.</p>
+</section></main>
+<footer><a href="/sublingo.html">SubLingo 商品ページに戻る</a></footer>
+</body></html>
