@@ -27,6 +27,20 @@ python -m http.server 8765 --bind 127.0.0.1
 
 実在する資料が確認できないダウンロード案内は掲載せず、学校向け案内は既存の `for-schools.html` へ接続しています。ClassNaviの実践検証中とScholar Compassの設計中を分けて記載しました。
 
+## 2026-12-17 の改修(改善点リストの反映)
+
+- 画像: 支給PNG(1枚1〜2MB)を表示サイズに合わせたWebPに変換し、`public/assets/img/` に置きました。スマートフォン用に小さい版(`-sm`)も用意し、トップで読み込む画像は約15MBから約0.8MBになりました。元のPNGは Drive の素材フォルダとこのリポジトリの履歴に残っています。
+- ロゴと代表写真もWebPにしました(`logo.webp`、`profile.webp`)。構造化データの `logo` だけは `logo.png` のままです。
+- ヒーロー: 事業内容と所在地を一文で添え、生徒・保護者向けの「総合型選抜の相談」ボタンを追加しました。
+- 実績: 開閉欄から出し、常に表示するセクション(`#results`)にしました。数字の根拠の注記は未記入です(HTML内の TODO)。
+- 会社概要: 代表紹介の中の開閉欄から出し、独立したセクション(`#company`)にしました。設立年月などは未記入です(HTML内の TODO)。
+- 入口: 「企業・地域事業者の方へ」を追加。ヘッダーの「お問い合わせ」は対象別の入口(`#entry`)へ移動します。学校向けページにフォームへのボタンを追加しました。
+- 計測: Googleアナリティクスのタグを全ページに入れ、`analytics.js` で問い合わせフォーム・LINE・メール・LIGHTHOUSEのLPへのクリックを `contact_click` イベントとして記録します。
+- 共有画像: 1200×630 の `og-image.jpg` を作り、各ページに og:image などを設定しました。
+- 表記: ブランド表記を「PIVOT&QUEST」、塾名を「LIGHTHOUSE」にそろえました。登記上の社名「株式会社PIVOT＆QUEST」は規約などの本文でそのままです。英文は「Fail till you make it.」に直しました。
+- フォント: トップで使っていない太さ(Noto Serif JP 500、Zen Kaku Gothic New 900)の読み込みをやめました。
+- その他: meta keywords を削除、sitemap.xml の更新日をそろえ、「Project 01」を「Project」に変更しました。
+
 ## 検証結果
 
 - 旧HP相当の `c30d4aa` のリンク先17種類、開始時の `d9dc33a` のリンク先15種類をすべて維持（重複を除く。単独の `#` はトップリンクに置換済み）。
@@ -41,4 +55,4 @@ python -m http.server 8765 --bind 127.0.0.1
 
 GitHubの `main` をVercelプロジェクト `p-quest_corp` に連携し、`https://p-quest.com/` に公開します。
 
-`vercel.json` の `outputDirectory` は `.` に固定しています。未指定の場合、素材用の `public/` がVercelの公開ルートに自動選択され、ルート直下のHTMLが含まれず404になります。HTMLとCSSの配置を変えず、`/public/assets/drive/` の画像パスも保つための設定です。
+`vercel.json` の `outputDirectory` は `.` に固定しています。未指定の場合、素材用の `public/` がVercelの公開ルートに自動選択され、ルート直下のHTMLが含まれず404になります。HTMLとCSSの配置を変えず、`/public/assets/img/` の画像パスも保つための設定です。
