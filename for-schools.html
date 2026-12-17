@@ -32,8 +32,7 @@
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/yakuhanjp@3.4.1/dist/css/yakuhanjp.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Zilla+Slab:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;family=Jost:wght@300;400&amp;display=swap" rel="stylesheet">
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         :root {
@@ -55,14 +54,6 @@
 
         /* Nav */
         .nav { position: sticky; top: 0; z-index: 50; background: rgba(247,243,229,0.9); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
-        .nav-inner { width: min(1080px, 90vw); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
-        .nav-logo { display: flex; align-items: center; gap: 12px; font-weight: 900; letter-spacing: 0.08em; }
-        .nav-mark { height: 34px; width: auto; }
-        .nav-links { display: flex; align-items: center; gap: 26px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; }
-        .nav-links a:hover { color: var(--purple); }
-        .nav-cta { background: var(--orange); color: #fff !important; padding: 10px 20px; border-radius: 9px; box-shadow: 0 6px 16px rgba(238,98,35,0.22); }
-        .nav-cta:hover { background: var(--purple); color:#fff !important; }
-        @media (max-width: 767px) { .nav-links a:not(.nav-cta) { display: none; } }
 
         /* Hero */
         .hero { position: relative; overflow: hidden; padding: 84px 0 72px; }
@@ -139,29 +130,20 @@
 
         /* Footer */
         footer { padding: 44px 0 52px; }
-        .footer-inner { display: flex; flex-direction: column; gap: 24px; align-items: center; text-align: center; }
-        @media (min-width: 768px) { .footer-inner { flex-direction: row; justify-content: space-between; text-align: left; } }
-        .footer-brand { display: flex; align-items: center; gap: 16px; }
-        .footer-mark { height: 44px; width: auto; }
-        .footer-copy { font-size: 11px; color: var(--gray); letter-spacing: 0.08em; line-height: 1.8; }
-        .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; font-size: 12px; font-weight: 500; letter-spacing: 0.1em; color: var(--gray); }
-        .footer-links a:hover { color: var(--purple); }
-        @media (max-width: 360px) { .nav-logo span { display: none; } }
+    
     </style>
+    <link rel="stylesheet" href="./subpage.css?v=20261217">
 <script defer src="/analytics.js"></script>
 </head>
 <body>
-    <nav class="nav">
-        <div class="nav-inner">
-            <a href="./index.html" class="nav-logo"><span>PIVOT&amp;QUEST</span></a>
-            <div class="nav-links">
-                <a href="./index.html">会社トップ</a>
-                <a href="#approach">私たちの考え</a>
-                <a href="#offer">支援内容</a>
-                <a href="#contact" class="nav-cta">お問い合わせ</a>
-            </div>
-        </div>
-    </nav>
+    <a class="skip-link" href="#main">本文へ移動</a>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="./" aria-label="PIVOT&amp;QUEST トップへ"><span>PIVOT&amp;QUEST</span></a>
+    <nav aria-label="メインナビゲーション"><ul><li><a href="./#about">私たちについて</a></li><li><a href="./#services">事業</a></li><li><a href="./#results">実績</a></li><li><a href="./for-schools.html">学校の方へ</a></li><li><a href="./company.html">会社概要</a></li></ul></nav>
+    <a class="btn p" href="./#contact">お問い合わせ</a>
+  </div>
+</header>
 
     <header class="hero">
         <svg class="hero-poly" viewBox="0 0 420 360" aria-hidden="true">
@@ -172,7 +154,7 @@
             <path d="M320 60 L390 150 L290 190 Z" fill="#EE6223" fill-opacity="0.12" />
         </svg>
         <div class="wrap">
-            <p class="eyebrow">For Schools</p>
+            <p class="eyebrow">学校の方へ</p>
             <h1>探究・教科・進路を、<br><span class="accent">分断させない</span>。</h1>
             <p class="hero-lead">「探究に力を入れると教科がおろそかになる」「進路指導が偏差値中心になりがち」——現場で起きるこの分断を、生徒が立てる一つの<strong>「問い」</strong>でつなぎ直します。教育現場の実務に根ざした、PIVOT&QUESTの学校支援です。</p>
             <div class="hero-actions">
@@ -182,12 +164,12 @@
         </div>
     </header>
 
-    <main>
+    <main id="main">
         <!-- 課題 -->
         <section class="block band-white">
             <div class="wrap">
                 <div class="sec-head">
-                    <span class="eyebrow">Issues</span>
+                    <span class="eyebrow">課題</span>
                     <h2>現場で起きている、<br>3つの「分断」。</h2>
                 </div>
                 <div class="grid">
@@ -202,7 +184,7 @@
         <section id="approach" class="block">
             <div class="wrap">
                 <div class="sec-head">
-                    <span class="eyebrow">Approach</span>
+                    <span class="eyebrow">私たちの考え</span>
                     <h2>一つの「問い」が、<br>すべてをつなぐ。</h2>
                     <p>私たちは、生徒が自分の経験から立てた「問い」を軸に、探究・教科・進路を一本の線でつなぎます。探究には二つの目的があると考えています。</p>
                 </div>
@@ -217,7 +199,7 @@
         <section class="block band-white">
             <div class="wrap">
                 <div class="sec-head">
-                    <span class="eyebrow">Inquiry Map</span>
+                    <span class="eyebrow">進路探究マップ</span>
                     <h2>興味・問いから、<br>学問と進路へ。</h2>
                     <p>生徒の「好き・違和感・経験」は、問いを通じて学問領域へ、そしてその先の仕事・社会へ広がります。進路選びの段階で、この地図を一緒に描きます。</p>
                 </div>
@@ -257,7 +239,7 @@
         <section id="offer" class="block">
             <div class="wrap">
                 <div class="sec-head">
-                    <span class="eyebrow">Support</span>
+                    <span class="eyebrow">支援内容</span>
                     <h2>できること。</h2>
                     <p>総合型選抜対策専門塾 LIGHTHOUSE の運営、探究授業、進路指導という教育現場の実務をベースに、学校の状況に合わせて設計します。以下の4つを軸に支援します（具体的な内容・費用は個別にご相談ください）。</p>
                 </div>
@@ -273,7 +255,7 @@
         <!-- 実績 -->
         <section class="block band-white">
             <div class="wrap">
-                <div class="sec-head"><span class="eyebrow">Track Record</span><h2>教育現場の、実務から。</h2></div>
+                <div class="sec-head"><span class="eyebrow">実績</span><h2>教育現場の、実務から。</h2></div>
                 <div class="proof">
                     <div><div class="n slab">97<span style="font-size:20px;">件</span></div><div class="l">合格実績（2022〜2027年）</div></div>
                     <div><div class="n slab">82.9<span style="font-size:20px;">%</span></div><div class="l">合格率（97/117）</div></div>
@@ -289,26 +271,21 @@
                 <div class="cta">
                     <h2>まずは、現場の課題からお聞かせください。</h2>
                     <p>探究・教科・進路の分断について、貴校の状況に合わせてご一緒に考えます。オンラインでの相談から承ります。</p>
-                    <a href="https://forms.gle/o3NBaoy7CoT4KCFY7" target="_blank" rel="noopener noreferrer" class="btn">フォームで相談する<svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m0 0l-6-6m6 6l-6 6" /></svg></a>
-                    <a href="mailto:info@p-quest.com?subject=学校支援のご相談" class="btn">メールで相談する<svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m0 0l-6-6m6 6l-6 6" /></svg></a>
+                    <div class="cta-btns"><a href="https://forms.gle/o3NBaoy7CoT4KCFY7" target="_blank" rel="noopener noreferrer" class="btn">フォームで相談する<svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m0 0l-6-6m6 6l-6 6" /></svg></a>
+                    <a href="mailto:info@p-quest.com?subject=学校支援のご相談" class="btn">メールで相談する<svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m0 0l-6-6m6 6l-6 6" /></svg></a></div>
                 </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <div class="wrap footer-inner">
-            <div class="footer-brand">
-                <img src="./logo.webp" alt="" class="footer-mark">
-                <p class="footer-copy">&copy; 2026 PIVOT&amp;QUEST Inc.<br>All Rights Reserved.</p>
-            </div>
-            <div class="footer-links">
-                <a href="./index.html">会社トップ</a>
-                <a href="./privacy-policy.html">プライバシーポリシー</a>
-                <a href="./terms.html">サイト利用規約</a>
-                <a href="https://note.com/veintiuno" target="_blank" rel="noopener noreferrer">公式note</a>
-            </div>
-        </div>
-    </footer>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><img src="./public/assets/img/top/pnq.png" alt="PnQ" loading="lazy"><p>株式会社PIVOT&amp;QUEST</p><span>茨城県つくば市　設立 2025.10.10</span></div>
+      <nav class="links" aria-label="サイト内リンク"><a href="https://lp.p-quest.com/" rel="noopener noreferrer" target="_blank">LIGHTHOUSE</a><a href="./company.html">会社概要</a><a href="./for-schools.html">学校の方へ</a><a href="./company.html#faq">よくある質問</a><a href="https://classnavi.p-quest.com/" rel="noopener noreferrer" target="_blank">ClassNavi</a><a href="https://note.com/veintiuno" rel="noopener noreferrer" target="_blank">公式note</a><a href="https://compass.p-quest.com/" rel="noopener noreferrer" target="_blank">Scholar Compass</a><a href="./privacy-policy.html">プライバシーポリシー</a><a href="./sublingo.html">SubLingo</a><a href="./terms.html">利用規約</a><a href="https://juku.p-quest.com/" rel="noopener noreferrer" target="_blank">塾の分析ノート</a></nav>
+    </div>
+    <div class="bottom"><span>© PIVOT&amp;QUEST Inc.</span><span>想いを言葉に。言葉を未来へ。</span></div>
+  </div>
+</footer>
 </body>
 </html>
