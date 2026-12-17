@@ -4,6 +4,9 @@
 /* 旧ページの変数を新しい色に置き換える */
 --paper:var(--cream);--white:var(--card);--ink:var(--gray);--purple:var(--pur);--purple-soft:var(--pur2);--orange:var(--ora);--orange-soft:#fbe3d6;--rule:var(--line)}
 html,body{overflow-x:clip}
+body{margin:0}
+header a,footer a{color:inherit;text-decoration:none}
+header ul,footer ul{list-style:none}
 body{background:var(--cream);color:var(--gray);font-family:var(--goth);font-size:16px;line-height:2;letter-spacing:.05em;word-break:keep-all;overflow-wrap:anywhere;line-break:strict;-webkit-font-smoothing:antialiased}
 .wrap,main.wrap{width:min(1200px,calc(100% - 120px));max-width:none;margin-inline:auto;padding:0}
 .legal .wrap{width:min(880px,calc(100% - 120px))}
@@ -34,7 +37,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--ora);outline-offse
 .domain-head .en,.domain-title .en{font-family:var(--geo);font-weight:400;letter-spacing:.2em;color:var(--gray2)}
 
 /* ボタンとリンク */
-.btn{height:54px;padding:0 30px;border-radius:2px;background:var(--ora);color:#fff;font-weight:500;font-size:15px;letter-spacing:.08em;box-shadow:none;transition:background .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:54px;padding:0 30px;border-radius:2px;background:var(--ora);color:#fff;font-weight:500;font-size:15px;letter-spacing:.08em;box-shadow:none;transition:background .2s}
 .btn:hover{background:var(--pur);color:#fff;transform:none}
 .link-quiet{color:var(--pur);border-bottom:2px solid var(--ora);padding-bottom:2px}
 .link-quiet:hover{color:var(--ora);border-color:var(--ora)}
