@@ -37,7 +37,10 @@ h2{font-family:var(--min);font-weight:600;color:var(--pur);font-size:clamp(1.6re
 h3{font-family:var(--min);font-weight:600;color:var(--pur);letter-spacing:.06em}
 main a{color:var(--pur);text-decoration:none;border-bottom:1px solid var(--ora)}
 .lead{font-family:var(--min);font-weight:600;color:var(--gray);font-size:1.4rem;margin:1rem 0;line-height:1.7}
-.hero a{display:inline-block;margin-top:1.2rem}
+.hero-links{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.6rem;margin-top:1.4rem}
+main a.store{display:inline-flex;align-items:center;min-height:48px;padding:0 1.4rem;background:var(--ora);color:#fff;border:0;font-weight:600;letter-spacing:.04em}
+main a.store:hover{background:var(--pur)}
+.contact .hero-links{margin:0 0 1.2rem}
 .example{padding:clamp(1.4rem,4vw,3rem);background:var(--pur);color:var(--cream);border-radius:0;border-top:4px solid var(--ora)}
 .example small{color:rgba(246,242,229,.7)}
 .english{margin:1.6rem 0 .15rem;font-family:var(--geo);font-weight:400;font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.5;letter-spacing:0}
@@ -68,6 +71,7 @@ figure.wide figcaption{margin-top:.7rem;font-size:.9rem;color:var(--gray2)}
 .steps li::before{content:counter(step);grid-row:span 2;font-family:var(--geo);font-weight:300;font-size:2.4rem;line-height:1;color:var(--ora)}
 .steps li h3{font-size:1.15rem;line-height:1.6}
 .steps li p{margin-top:.3rem}
+.steps li>*{grid-column:2}
 .faq details{border-top:1px solid var(--line);padding:1.1rem 0}
 .faq details:last-child{border-bottom:1px solid var(--line)}
 .faq summary{cursor:pointer;font-family:var(--min);font-weight:600;color:var(--pur);font-size:1.08rem;list-style:none;position:relative;padding-right:2rem}
@@ -94,7 +98,7 @@ figure.wide figcaption{margin-top:.7rem;font-size:.9rem;color:var(--gray2)}
   </div>
 </header>
 <main id="main">
-<section class="hero"><div><h1 lang="en">SubLingo</h1><p class="lead">好きな動画の、気になるひと言を教材に。</p><p>YouTubeの英語字幕と日本語訳を並べて表示するChrome拡張機能です。単語にカーソルを合わせると動画が一時停止。意味を確かめて、同じ場面から続きを楽しめます。</p><a href="#features">機能と使い方を見る</a></div>
+<section class="hero"><div><h1 lang="en">SubLingo</h1><p class="lead">好きな動画の、気になるひと言を教材に。</p><p>YouTubeの英語字幕と日本語訳を並べて表示するChrome拡張機能です。単語にカーソルを合わせると動画が一時停止。意味を確かめて、同じ場面から続きを楽しめます。</p><p class="hero-links"><a class="store" href="https://chromewebstore.google.com/detail/sublingo-dual-subtitles-s/eanflenjcchicnhlhokcgkcoijgdmomo" target="_blank" rel="noopener">Chromeウェブストアで見る</a><a href="#features">機能と使い方を見る</a></p></div>
 <div class="example"><small>字幕の表示例</small><p class="english" lang="en">I finally got the <strong>hang</strong> of it.</p><p>ようやくコツがつかめたよ。</p><details><summary>この場面での「hang」の意味を見る</summary><p><b lang="en">get the hang of</b> は「〜のコツをつかむ」。ここでは練習して、やっとやり方が分かったという意味です。</p></details></div></section>
 <section class="features" id="features"><h2>SubLingoの主な機能</h2>
 <p class="sec-lead">やることは3つだけ。普段どおり動画を観る。気になる単語にマウスを乗せて止める・わかる。ワンクリックで残して、あとで戻る。この流れを動画画面から一歩も離れずに完結させます。</p>
@@ -108,7 +112,7 @@ figure.wide figcaption{margin-top:.7rem;font-size:.9rem;color:var(--gray2)}
 <section class="steps" id="howto"><h2>SubLingoの使い方（導入から実践までの5ステップ）</h2>
 <p class="sec-lead">導入から使い始めまでは、2分もかかりません。まずは無料の範囲で触ってみてください。</p>
 <ol>
-<li><h3>ChromeウェブストアからSubLingoを追加する</h3><p>PCのChromeに入れるだけで準備完了です。</p></li>
+<li><h3>ChromeウェブストアからSubLingoを追加する</h3><p>PCのChromeに入れるだけで準備完了です。</p><p><a href="https://chromewebstore.google.com/detail/sublingo-dual-subtitles-s/eanflenjcchicnhlhokcgkcoijgdmomo" target="_blank" rel="noopener">SubLingo（Chromeウェブストア）</a></p></li>
 <li><h3>いつも見ているYouTube動画を1本開く</h3><p>英語のニュースでも、海外のVlogでも、ゲーム実況でも構いません。字幕がオフの動画でも自動で字幕がオンになり、全幅の二重字幕が表示されます。</p></li>
 <li><h3>気になった単語を1日3個だけホバーしてみる</h3><p>最初から全部の単語を止めると疲れるので、なんとなく引っかかった3個だけで大丈夫です。止まった瞬間に意味を見て、気に入ったら保存ボタンを押す。これだけで十分です。</p></li>
 <li><h3>もっと詳しい文脈解説が欲しくなったらGemini APIキーを設定する</h3><p>APIキーを入れなくても、簡易辞書モードのまま普通に動きます。シーン別の詳しいニュアンス解説を出したい場合は、Google AI Studioで取得したご自身のGemini APIキーを設定画面に貼るだけで一気に精度が上がります。</p></li>
@@ -127,7 +131,7 @@ figure.wide figcaption{margin-top:.7rem;font-size:.9rem;color:var(--gray2)}
 <details><summary>無料版のまま使い続けても勝手に課金されませんか？</summary><p>勝手に課金されることはありません。無料版はクレジットカード登録不要ですぐに使え、Pro版へのアップグレードも設定画面からご自身で申し込んだ場合のみ適用されます。</p></details>
 <details><summary>普段どおり字幕なしで動画を観たいときはオフにできますか？</summary><p>はい、キーボードの Alt + Shift + S か、動画左上の電源マークボタン・拡張機能ポップアップのスイッチからワンクリックでいつでもON/OFFを切り替えられます。</p></details>
 </section>
-<section class="contact" id="contact"><h2>提供元・お問い合わせ</h2><p>SubLingoは株式会社PIVOT＆QUESTが開発・運営しています。Chromeウェブストアで公開済みで、基本無料で使い始められます。</p><a href="mailto:info@p-quest.com?subject=SubLingoについて">SubLingoについてメールで問い合わせる</a></section>
+<section class="contact" id="contact"><h2>提供元・お問い合わせ</h2><p>SubLingoは株式会社PIVOT＆QUESTが開発・運営しています。Chromeウェブストアで公開済みで、基本無料で使い始められます。</p><p class="hero-links"><a class="store" href="https://chromewebstore.google.com/detail/sublingo-dual-subtitles-s/eanflenjcchicnhlhokcgkcoijgdmomo" target="_blank" rel="noopener">Chromeウェブストアで見る</a></p><a href="mailto:info@p-quest.com?subject=SubLingoについて">SubLingoについてメールで問い合わせる</a></section>
 </main><footer>
   <div class="wrap">
     <div class="top">
