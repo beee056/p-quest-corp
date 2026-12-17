@@ -5,8 +5,8 @@
 --paper:var(--cream);--white:var(--card);--ink:var(--gray);--purple:var(--pur);--purple-soft:var(--pur2);--orange:var(--ora);--orange-soft:#fbe3d6;--rule:var(--line)}
 html,body{overflow-x:clip}
 body{background:var(--cream);color:var(--gray);font-family:var(--goth);font-size:16px;line-height:2;letter-spacing:.05em;word-break:keep-all;overflow-wrap:anywhere;line-break:strict;-webkit-font-smoothing:antialiased}
-.wrap{width:min(1200px,calc(100% - 120px));margin-inline:auto}
-main.wrap{width:min(1080px,calc(100% - 120px))}
+.wrap,main.wrap{width:min(1200px,calc(100% - 120px));max-width:none;margin-inline:auto;padding:0}
+.legal .wrap{width:min(880px,calc(100% - 120px))}
 .slab{font-family:var(--geo);font-weight:300}
 
 /* ヘッダー（トップと同じ） */
@@ -61,6 +61,8 @@ section.band-white{background:var(--cream2)}
 .domain.d1 .domain-title,.domain.d2 .domain-title,.domain.d3 .domain-title,.domain.d4 .domain-title{border-bottom:2px solid var(--pur)}
 .thread .q{color:var(--pur)}
 .thread .out b,.chain .col.job .val{color:var(--ora)}
+.threads .thread{background:none;box-shadow:none;border-radius:0}
+.threads .thread+.thread{border-top:1px solid var(--line)}
 .voice{background:var(--pur2);border-radius:4px}
 
 /* 相談の帯 */
@@ -71,6 +73,8 @@ section.band-white{background:var(--cream2)}
 .cta .btn:hover{background:var(--cream);color:var(--pur)}
 
 /* 規約・ポリシー */
+.legal{padding:60px 0 120px}
+.legal-body{border:0;box-shadow:0 0 0 1px rgba(71,20,148,.1);border-radius:4px}
 .legal-body h2{color:var(--pur)}
 .legal-body h2::before{background:var(--ora)}
 .legal-body a{color:var(--pur);border-bottom:1px solid var(--ora);text-decoration:none}
@@ -87,7 +91,7 @@ footer .links a:hover{color:var(--ora)}
 footer .bottom{display:flex;justify-content:space-between;margin-top:90px;padding-top:26px;border-top:1px solid rgba(246,242,229,.2);font-size:12px;color:rgba(246,242,229,.6);font-family:var(--geo);letter-spacing:.1em}
 
 @media (max-width:980px){
- .wrap,main.wrap{width:calc(100% - 48px)}
+ .wrap,main.wrap,.legal .wrap{width:calc(100% - 48px)}
  .nav ul{display:none}
  footer .top{flex-direction:column;gap:40px}
  footer .bottom{flex-direction:column;gap:8px}
@@ -95,7 +99,8 @@ footer .bottom{display:flex;justify-content:space-between;margin-top:90px;paddin
 @media (max-width:560px){
  :root{--gray2:#5c5850}
  body{font-size:14px;line-height:1.9}
- .wrap,main.wrap{width:calc(100% - 40px)}
+ .wrap,main.wrap,.legal .wrap{width:calc(100% - 40px)}
+ .legal{padding:36px 0 80px}
  .nav{height:68px}
  .nav .logo span{font-size:16px}
  .nav .btn{height:36px;padding:0 14px;font-size:12px}
