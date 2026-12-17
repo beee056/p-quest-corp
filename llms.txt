@@ -31,7 +31,7 @@
 
 ## 主なページ
 - トップ：https://p-quest.com/
-- 会社概要・よくある質問：https://p-quest.com/company.html
+- 会社概要・理念・事業の詳しい内容・相談できること・よくある質問：https://p-quest.com/company.html
 - 学校の方へ：https://p-quest.com/for-schools.html
 - LIGHTHOUSE：https://lp.p-quest.com/
 - ClassNavi：https://classnavi.p-quest.com/
