@@ -119,7 +119,7 @@ footer .bottom{display:flex;justify-content:space-between;margin-top:90px;paddin
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* 改行：見出しは語のまとまりで折る（対応ブラウザのみ） */
-h1,h2,h3{word-break:auto-phrase;text-wrap:balance}
+h1,h2,h3,summary{word-break:auto-phrase;text-wrap:balance}
 p,li,dd{text-wrap:pretty}
 /* CTAのボタン2つ */
 .cta-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
