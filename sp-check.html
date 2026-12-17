@@ -4,4 +4,5 @@
 <script>
 var y=+(new URLSearchParams(location.search).get('y')||0),f=document.getElementById('f');
 f.onload=function(){setTimeout(function(){var d=f.contentDocument.documentElement;var st=f.contentDocument.createElement('style');st.textContent='html{scrollbar-width:none}html::-webkit-scrollbar{display:none}';f.contentDocument.head.appendChild(st);f.contentWindow.scrollTo(0,y);document.getElementById('h').textContent='H='+d.scrollHeight+' y='+f.contentWindow.scrollY;},1200)};
+document.addEventListener('keydown',function(e){var w=f.contentWindow;if(e.key=='n')w.scrollBy(0,860);if(e.key=='t')w.scrollTo(0,0);if(e.key=='e')w.scrollTo(0,1e6);setTimeout(function(){document.getElementById('h').textContent='H='+f.contentDocument.documentElement.scrollHeight+' y='+w.scrollY;},300)});
 </script></body></html>
