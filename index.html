@@ -392,6 +392,9 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--ora);outline-offse
  .founder .pic img{height:124px;left:50%;transform:translateX(-50%)}
 }
 body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict}
+/* Dec 17: header shows the name only, no penguin mark */
+.nav .logo span{font-size:19px}
+@media (max-width:560px){.nav .logo span{font-size:16px}}
 </style>
 <script defer src="/analytics.js"></script>
 </head>
@@ -400,7 +403,7 @@ body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict}
 <header class="hero" id="top">
   <img class="peng" src="./public/assets/img/top/peng-fill.png" alt="">
   <div class="wrap nav">
-    <a class="logo" href="./" aria-label="PIVOT&amp;QUEST トップへ"><img src="./public/assets/img/top/peng-head.png" alt=""><span>PIVOT&amp;QUEST</span></a>
+    <a class="logo" href="./" aria-label="PIVOT&amp;QUEST トップへ"><span>PIVOT&amp;QUEST</span></a>
     <nav aria-label="メインナビゲーション"><ul><li><a href="#about">私たちに<wbr>ついて</a></li><li><a href="#services">事業</a></li><li><a href="#results">実績</a></li><li><a href="./for-schools.html">学校の<wbr>方へ</a></li><li><a href="./company.html">会社概要</a></li></ul></nav>
     <a class="btn p" href="#contact">お問い合わせ</a>
   </div>
