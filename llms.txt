@@ -6,6 +6,7 @@
 - 教育支援：総合型選抜対策専門塾 LIGHTHOUSE。自己分析、志望理由書・小論文の指導、面接対策、進路選択までの個別伴走
 - 学校支援：探究授業の設計、キャリア教育、進路指導、教員研修を学校ごとに設計・実施
 - システム開発：学校・塾向け運営支援システム ClassNavi（自社の教育現場で実践検証中）、進捗管理システム Scholar Compass（設計中）、英語学習のChrome拡張機能 SubLingo
+- メディア：塾の分析ノート。塾・学校の料金や仕組み、評判を公式情報をもとに整理し比較できるメディア
 - 企業支援：業務改善、仕組み化、採用・営業支援、人材育成・研修設計、資料作成、AI活用支援
 - 制作支援：Web・LP・動画・資料制作（準備中）
 
@@ -33,4 +34,5 @@
 - LIGHTHOUSE：https://lp.p-quest.com/
 - ClassNavi：https://classnavi.p-quest.com/
 - Scholar Compass：https://compass.p-quest.com/
+- 塾の分析ノート：https://juku.p-quest.com/
 - 代表のnote：https://note.com/veintiuno
