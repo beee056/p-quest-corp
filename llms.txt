@@ -1,0 +1,40 @@
+# 株式会社PIVOT&QUEST（PIVOT&QUEST Inc.）
+
+> 茨城県つくば市の教育会社です。総合型選抜対策の専門塾「LIGHTHOUSE」の運営、学校の探究授業・キャリア教育の設計と実施、学校・塾向けの運営支援システム「ClassNavi」の開発を行っています。
+
+## 事業
+- 教育支援：総合型選抜対策専門塾 LIGHTHOUSE。自己分析、志望理由書・小論文の指導、面接対策、進路選択までの個別伴走
+- 学校支援：探究授業の設計、キャリア教育、進路指導、教員研修を学校ごとに設計・実施
+- システム開発：学校・塾向け運営支援システム ClassNavi（自社の教育現場で実践検証中）、進捗管理システム Scholar Compass（設計中）、英語学習のChrome拡張機能 SubLingo
+- メディア：塾の分析ノート。塾・学校の料金や仕組み、評判を公式情報をもとに整理し比較できるメディア
+- 企業支援：業務改善、仕組み化、採用・営業支援、人材育成・研修設計、資料作成、AI活用支援
+- 制作支援：Web・LP・動画・資料制作（準備中）
+
+## 実績（2026年12月時点の当社集計）
+- 総合型選抜の合格支援：2022〜2026年で94件中84件合格
+- 慶應義塾大学SFC：6年連続で合格者を輩出
+- 生徒・保護者からの口コミ評価：4.94／5（95件の平均）
+- 生徒約250名規模の教育現場の運営・授業設計、大学生チューター約40名の育成
+- 160名が同時に取り組む探究授業の企画・実施
+
+## 会社情報
+- 会社名：株式会社PIVOT＆QUEST（PIVOT&QUEST Inc.）
+- 設立：2025年10月10日
+- 代表者：代表取締役 田邊 勇人（指導歴10年）
+- 所在地：茨城県つくば市
+
+## お問い合わせ
+- お問い合わせフォーム：https://forms.gle/o3NBaoy7CoT4KCFY7
+- メール：info@p-quest.com
+- 公式LINE：https://lin.ee/brTdUGs
+- 総合型選抜の相談（生徒・保護者の方）：https://lp.p-quest.com/
+
+## 主なページ
+- トップ：https://p-quest.com/
+- 会社概要・理念・事業の詳しい内容・相談できること・よくある質問：https://p-quest.com/company.html
+- 学校の方へ：https://p-quest.com/for-schools.html
+- LIGHTHOUSE：https://lp.p-quest.com/
+- ClassNavi：https://classnavi.p-quest.com/
+- Scholar Compass：https://compass.p-quest.com/
+- 塾の分析ノート：https://juku.p-quest.com/
+- 代表のnote：https://note.com/veintiuno

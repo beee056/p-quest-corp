@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img">
+<g>
+<polygon points="131,26 174,69 140,60" fill="#f35814"/>
+<polygon points="69,174 60,140 100,156" fill="#f35814"/>
+<polygon points="138,62 84,84 100,100" fill="#f35814"/><polygon points="138,62 100,100 116,116" fill="#471494"/><polygon points="62,138 84,84 116,116" fill="#471494"/>
+<g fill="none" stroke="#f6f2e5" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="174,131 131,174 140,140"/>
+<polygon points="174,131 140,140 156,100"/>
+<polygon points="131,174 69,174 100,156"/>
+<polygon points="131,174 100,156 140,140"/>
+<polygon points="69,174 26,131 60,140"/>
+<polygon points="69,174 60,140 100,156"/>
+<polygon points="26,131 26,69 44,100"/>
+<polygon points="26,131 44,100 60,140"/>
+<polygon points="26,69 69,26 60,60"/>
+<polygon points="26,69 60,60 44,100"/>
+<polygon points="69,26 131,26 100,44"/>
+<polygon points="69,26 100,44 60,60"/>
+<polygon points="131,26 174,69 140,60"/>
+<polygon points="131,26 140,60 100,44"/>
+<polygon points="174,69 174,131 156,100"/>
+<polygon points="174,69 156,100 140,60"/>
+<polygon points="138,62 84,84 62,138 116,116"/><polyline points="138,62 100,100"/>
+</g></g></svg>
