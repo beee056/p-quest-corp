@@ -13,7 +13,7 @@
 
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SubLingo｜動画の字幕で英語を学ぶChrome拡張機能｜株式会社PIVOT&amp;QUEST</title>
-<meta name="description" content="YouTubeの英語字幕と訳を見比べ、気になる単語をその場で確認。SubLingoの使い方と無料版・Proの料金をご紹介します。">
+<meta name="description" content="YouTubeの英語字幕と訳を見比べ、気になる単語をその場で確認。SubLingoの使い方と無料版・Proの機能をご紹介します。">
 <link rel="canonical" href="https://p-quest.com/sublingo.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="SubLingo｜動画の字幕で英語を学ぶChrome拡張機能">
@@ -49,10 +49,33 @@ main a{color:var(--pur);text-decoration:none;border-bottom:1px solid var(--ora)}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin:1.6rem 0}
 .card{padding:1.5rem 1.8rem;background:var(--card);box-shadow:0 0 0 1px rgba(71,20,148,.1);border-radius:4px}
 .card h3{font-size:1.45rem}
-.price{font-size:1.1rem;font-weight:700;margin:.4rem 0;color:var(--ora)}
-.card ul{padding-left:1.2rem}
+.card ul{padding-left:1.2rem;margin:.8rem 0 0}.card li+li{margin-top:.3rem}
 .note{color:var(--gray2)}
 .contact p{margin:.8rem 0}
+.features,.steps,.faq{border-top:1px solid var(--line)}
+.sec-lead{margin:1rem 0 2.4rem;max-width:46em}
+.feature{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(1.4rem,4vw,3.2rem);align-items:center;padding:clamp(1.6rem,3.5vw,2.6rem) 0;border-top:1px dashed var(--line)}
+.feature.rev>figure{order:2}
+.feature h3{font-size:clamp(1.2rem,2.2vw,1.45rem);line-height:1.6;margin-bottom:.8rem}
+.feature p+p{margin-top:.7rem}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 0 0 1px rgba(71,20,148,.18)}
+figure.small{justify-self:center;max-width:446px;width:100%}
+figure.wide{margin:.6rem 0 1.6rem}
+figure.wide figcaption{margin-top:.7rem;font-size:.9rem;color:var(--gray2)}
+.steps ol{list-style:none;counter-reset:step;padding:0;margin:0;display:grid;gap:0}
+.steps li{counter-increment:step;display:grid;grid-template-columns:3.2rem 1fr;column-gap:1.2rem;padding:1.3rem 0;border-top:1px dashed var(--line)}
+.steps li::before{content:counter(step);grid-row:span 2;font-family:var(--geo);font-weight:300;font-size:2.4rem;line-height:1;color:var(--ora)}
+.steps li h3{font-size:1.15rem;line-height:1.6}
+.steps li p{margin-top:.3rem}
+.faq details{border-top:1px solid var(--line);padding:1.1rem 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-family:var(--min);font-weight:600;color:var(--pur);font-size:1.08rem;list-style:none;position:relative;padding-right:2rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:.2rem;top:0;font-family:var(--geo);color:var(--ora);font-size:1.4rem;line-height:1.4}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin-top:.7rem}
+@media(max-width:720px){.feature{grid-template-columns:1fr}.feature.rev>figure{order:0}.steps li{grid-template-columns:2.4rem 1fr;column-gap:.8rem}.steps li::before{font-size:1.9rem}figure.wide{overflow-x:auto}figure.wide img{min-width:640px}}
 @media(max-width:980px){main{width:calc(100% - 48px)}}
 @media(max-width:720px){.hero,.cards{grid-template-columns:1fr}.card{padding:1.3rem}}
 @media(max-width:560px){main{width:calc(100% - 40px)}}
@@ -71,13 +94,40 @@ main a{color:var(--pur);text-decoration:none;border-bottom:1px solid var(--ora)}
   </div>
 </header>
 <main id="main">
-<section class="hero"><div><h1 lang="en">SubLingo</h1><p class="lead">好きな動画の、気になるひと言を教材に。</p><p>YouTubeの英語字幕と日本語訳を並べて表示するChrome拡張機能です。単語にカーソルを合わせると動画が一時停止。意味を確かめて、同じ場面から続きを楽しめます。</p><a href="#plans">機能と料金を見る</a></div>
+<section class="hero"><div><h1 lang="en">SubLingo</h1><p class="lead">好きな動画の、気になるひと言を教材に。</p><p>YouTubeの英語字幕と日本語訳を並べて表示するChrome拡張機能です。単語にカーソルを合わせると動画が一時停止。意味を確かめて、同じ場面から続きを楽しめます。</p><a href="#features">機能と使い方を見る</a></div>
 <div class="example"><small>字幕の表示例</small><p class="english" lang="en">I finally got the <strong>hang</strong> of it.</p><p>ようやくコツがつかめたよ。</p><details><summary>この場面での「hang」の意味を見る</summary><p><b lang="en">get the hang of</b> は「〜のコツをつかむ」。ここでは練習して、やっとやり方が分かったという意味です。</p></details></div></section>
-<section class="pricing" id="plans"><h2>無料版とProの機能・料金</h2><div class="cards">
-<article class="card"><h3>無料版</h3><p class="price">無料</p><ul><li>YouTubeの二重字幕とホバー辞書</li><li>外部英語字幕（SRT・VTT）の読み込みとタイミング調整</li><li>単語帳に50件まで保存、CSV出力</li><li>AI詳細解説は1日10回まで</li></ul></article>
-<article class="card"><h3>SubLingo Pro</h3><p class="price">月額2.99米ドル ／ 買い切り34.99米ドル</p><ul><li>無料版の機能に加えてPrime Videoに対応</li><li>発音の読み上げ、単語帳を300件に拡張</li><li>AI詳細解説の拡張機能内の回数制限を解除</li></ul><p>月額は購入時と以降毎月、買い切りは購入時に1回請求します。</p></article></div>
-<p class="note">AI詳細解説にはご自身のGemini APIキーが必要です。Google側の利用条件・上限が適用されます。Prime Videoで日本語字幕のみの作品は、外部英語字幕を読み込むか、日本語からの機械翻訳を任意で有効にできます。</p></section>
-<section class="contact" id="contact"><h2>提供元・お問い合わせ</h2><p>SubLingoは株式会社PIVOT＆QUESTが開発・運営しています。Chrome ウェブストアでの一般配布は公開準備中です。</p><a href="mailto:info@p-quest.com?subject=SubLingoについて">SubLingoについてメールで問い合わせる</a></section>
+<section class="features" id="features"><h2>SubLingoの主な機能</h2>
+<p class="sec-lead">やることは3つだけ。普段どおり動画を観る。気になる単語にマウスを乗せて止める・わかる。ワンクリックで残して、あとで戻る。この流れを動画画面から一歩も離れずに完結させます。</p>
+<div class="feature"><figure><img src="./public/assets/img/sublingo/dual.webp" alt="動画の下に英語と日本語の字幕が2段で表示されている画面" width="1024" height="548" loading="lazy" decoding="async"></figure><div><h3>全幅二重字幕とドラッグ位置調整</h3><p>動画プレイヤーの横幅いっぱいに表示される全幅二重字幕です。上段に英語、下段に日本語が同時に並びます。英語のセリフを耳と目で追いながら、意味も一瞬で視界に入ってきます。</p><p>字幕バーの上にある小さなハンドルを上下にドラッグして、好きな高さへ自由に動かせます。ニュース番組のテロップにも被りません。</p></div></div>
+<div class="feature rev"><figure><img src="./public/assets/img/sublingo/hover.webp" alt="字幕の単語にカーソルを合わせ、意味と場面に沿った解説が表示されている画面" width="1024" height="544" loading="lazy" decoding="async"></figure><div><h3>単語ホバーで自動一時停止・発音・AI文脈解説</h3><p>字幕に出てきた知らない単語にマウスカーソルを乗せるだけで、動画が自動でピタッと止まります。マウスを離せば、そのまま再生が再開されます。</p><p>基本の意味だけでなく、そのシーンに沿った解説まで出てきます。発音ボタンで読み上げ、保存ボタンでその場で単語帳へ入ります。</p></div></div>
+<div class="feature"><figure class="small"><img src="./public/assets/img/sublingo/search.webp" alt="作品名を入れて字幕検索サイトを開く「字幕を探す」パネル" width="446" height="202" loading="lazy" decoding="async"></figure><div><h3>英語字幕がない作品向け「字幕を探す」と外部字幕の読み込み</h3><p>動画上から開ける「字幕を探す」パネルで、作品名を入れたまま字幕検索サイトを新しいタブで開けます。</p><p>手に入れた英語の字幕ファイル（.srt や .vtt）は、動画画面にドラッグ＆ドロップするだけで同期できます。音声と微妙にズレていても、[ キーで0.5秒遅く、] キーで0.5秒早く微調整できます。</p></div></div>
+<div class="feature rev"><figure><img src="./public/assets/img/sublingo/vocab.webp" alt="保存した単語が再生時刻つきで並ぶ単語帳の画面" width="1024" height="544" loading="lazy" decoding="async"></figure><div><h3>タイムスタンプ付き単語帳とAnki・Excel向けCSV出力</h3><p>どの動画の何分何秒で出会った単語なのかが自動で記録されます。タイムスタンプを押せば、YouTube動画の該当シーンへ一発でジャンプできます。</p><p>単語帳はワンクリックでCSVファイルとして書き出せます。Excelでそのまま開いて眺めるのもいいですし、Ankiという暗記アプリに取り込んでスキマ時間に復習することもできます。</p></div></div>
+<figure class="wide"><img src="./public/assets/img/sublingo/csv.webp" alt="書き出したCSVをExcelで開いた画面。単語・原形・意味・セリフ・和訳・動画タイトル・再生時刻が並ぶ" width="1010" height="160" loading="lazy" decoding="async"><figcaption>CSVには、単語・原形・意味・実際のセリフ・セリフの和訳・動画タイトル・再生時刻・ジャンプURL・保存日時が並びます。</figcaption></figure>
+<p class="note">ほかにも、Webサイト上の英文をドラッグ選択して翻訳・解説を出す機能や、過去のセリフ一覧から戻れる履歴パネル、ワンクリックで拡張機能を丸ごとON/OFFできるスイッチも入っています。</p>
+</section>
+<section class="steps" id="howto"><h2>SubLingoの使い方（導入から実践までの5ステップ）</h2>
+<p class="sec-lead">導入から使い始めまでは、2分もかかりません。まずは無料の範囲で触ってみてください。</p>
+<ol>
+<li><h3>ChromeウェブストアからSubLingoを追加する</h3><p>PCのChromeに入れるだけで準備完了です。</p></li>
+<li><h3>いつも見ているYouTube動画を1本開く</h3><p>英語のニュースでも、海外のVlogでも、ゲーム実況でも構いません。字幕がオフの動画でも自動で字幕がオンになり、全幅の二重字幕が表示されます。</p></li>
+<li><h3>気になった単語を1日3個だけホバーしてみる</h3><p>最初から全部の単語を止めると疲れるので、なんとなく引っかかった3個だけで大丈夫です。止まった瞬間に意味を見て、気に入ったら保存ボタンを押す。これだけで十分です。</p></li>
+<li><h3>もっと詳しい文脈解説が欲しくなったらGemini APIキーを設定する</h3><p>APIキーを入れなくても、簡易辞書モードのまま普通に動きます。シーン別の詳しいニュアンス解説を出したい場合は、Google AI Studioで取得したご自身のGemini APIキーを設定画面に貼るだけで一気に精度が上がります。</p></li>
+<li><h3>週末に単語帳やCSVを5分だけ眺める</h3><p>自分が本当に観た動画のセリフばかりなので、市販の単語帳より何倍もスッと頭に入ります。</p></li>
+</ol>
+</section>
+<section class="pricing" id="plans"><h2>無料版とProの機能</h2><div class="cards">
+<article class="card"><h3>無料版</h3><ul><li>YouTubeの全幅二重字幕（ドラッグで位置調整）</li><li>単語ホバー辞書と動画の自動一時停止・再生再開</li><li>外部英語字幕（.srt・.vtt）の読み込みとタイミング調整</li><li>動画上から開ける「字幕を探す」パネルとセリフ履歴パネル</li><li>一般Webサイトでの選択テキスト翻訳・解説</li><li>単語帳に50件まで保存、CSV出力</li><li>AI詳細解説は1日10回まで</li></ul></article>
+<article class="card"><h3>SubLingo Pro</h3><ul><li>無料版の機能に加えてPrime Videoに対応</li><li>発音の読み上げ、単語帳を300件に拡張</li><li>AI詳細解説の拡張機能内の回数制限を解除</li><li>キーボード視聴ショートカット（Aで前のセリフ、Sでリピート、Dで次へ、Bで字幕ぼかし練習モード）</li></ul></article>
+</div>
+<p class="note">AI詳細解説にはご自身のGemini APIキーが必要です。Google側の利用条件・上限が適用されます。Prime Videoで日本語字幕のみの作品は、外部英語字幕を読み込むか、日本語からの機械翻訳を任意で有効にできます。</p></section>
+<section class="faq" id="faq"><h2>よくある質問</h2>
+<details><summary>スマホやタブレットでも使えますか？</summary><p>PC版のGoogle Chrome専用です。YouTubeやAmazon Prime VideoをパソコンのChromeブラウザで視聴する際に利用できます。</p></details>
+<details><summary>Gemini APIキーを設定しなくても使えますか？</summary><p>はい、APIキー未設定のままでも二重字幕や簡易ホバー辞書、単語保存などの基本機能はすべて使えます。シーンに合わせた詳しい文法・ニュアンス解説を出したいときだけ、Google AI Studioで取得したご自身のGemini APIキーを設定画面に入力してください。</p></details>
+<details><summary>Amazon Prime Videoで英語字幕がない映画でも使えますか？</summary><p>使えます。動画左上の「字幕を探す」パネルから字幕検索サイトを開き、用意した英語字幕ファイル（.srt / .vtt）を動画画面へドラッグ＆ドロップするだけで同期できます。音声とのズレも [ キーと ] キーで0.5秒単位で調整可能です。</p></details>
+<details><summary>無料版のまま使い続けても勝手に課金されませんか？</summary><p>勝手に課金されることはありません。無料版はクレジットカード登録不要ですぐに使え、Pro版へのアップグレードも設定画面からご自身で申し込んだ場合のみ適用されます。</p></details>
+<details><summary>普段どおり字幕なしで動画を観たいときはオフにできますか？</summary><p>はい、キーボードの Alt + Shift + S か、動画左上の電源マークボタン・拡張機能ポップアップのスイッチからワンクリックでいつでもON/OFFを切り替えられます。</p></details>
+</section>
+<section class="contact" id="contact"><h2>提供元・お問い合わせ</h2><p>SubLingoは株式会社PIVOT＆QUESTが開発・運営しています。Chromeウェブストアで公開済みで、基本無料で使い始められます。</p><a href="mailto:info@p-quest.com?subject=SubLingoについて">SubLingoについてメールで問い合わせる</a></section>
 </main><footer>
   <div class="wrap">
     <div class="top">
