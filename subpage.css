@@ -1,0 +1,111 @@
+/* 下位ページ共通：トップ・会社概要と同じ名刺の見た目（Dec 17） */
+:root{--cream:#f6f2e5;--cream2:#efe9d8;--card:#fbf8ef;--pur:#471494;--pur2:#e3dcee;--ora:#f35814;--gray:#3d3b38;--gray2:#7b776e;--line:rgba(71,20,148,.18);
+--min:'Shippori Mincho B1',serif;--goth:'Zen Kaku Gothic New',sans-serif;--geo:'Jost',sans-serif;
+/* 旧ページの変数を新しい色に置き換える */
+--paper:var(--cream);--white:var(--card);--ink:var(--gray);--purple:var(--pur);--purple-soft:var(--pur2);--orange:var(--ora);--orange-soft:#fbe3d6;--rule:var(--line)}
+html,body{overflow-x:clip}
+body{background:var(--cream);color:var(--gray);font-family:var(--goth);font-size:16px;line-height:2;letter-spacing:.05em;word-break:keep-all;overflow-wrap:anywhere;line-break:strict;-webkit-font-smoothing:antialiased}
+.wrap{width:min(1200px,calc(100% - 120px));margin-inline:auto}
+main.wrap{width:min(1080px,calc(100% - 120px))}
+.slab{font-family:var(--geo);font-weight:300}
+
+/* ヘッダー（トップと同じ） */
+.skip-link{position:absolute;left:-9999px}
+.skip-link:focus{left:16px;top:16px;z-index:10;background:#fff;padding:8px 14px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--ora);outline-offset:3px}
+.nav{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;height:96px;background:none;border:0;backdrop-filter:none}
+.nav .logo{display:flex;align-items:center;gap:12px}
+.nav .logo span{font-family:var(--min);font-weight:600;color:var(--pur);font-size:19px;letter-spacing:.06em}
+.nav ul{display:flex;gap:34px;list-style:none;font-size:14px;color:var(--gray);margin:0;padding:0}
+.nav ul a:hover{color:var(--ora)}
+.nav .btn{height:44px;padding:0 22px;font-size:14px}
+.nav .btn.p{background:none;box-shadow:inset 0 0 0 1px var(--pur);color:var(--pur)}
+.nav .btn.p:hover{background:var(--pur);color:var(--cream);transform:none}
+
+/* 見出し・ラベル */
+.hero h1,.sec-head h2,.cta h2,.legal-title,.legal-body h2,.domain-head .jp,.domain-title .jp,.card h3,.aim-item h3,.offer-item h3,.map-dom{font-family:var(--min);font-weight:600;letter-spacing:.06em}
+.hero h1,.legal-title{color:var(--pur);line-height:1.6}
+.hero h1 .accent{color:var(--ora)}
+.sec-head h2{color:var(--pur);line-height:1.55}
+.eyebrow,.legal-en{display:flex;align-items:center;gap:10px;font-family:var(--goth);font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:none;color:var(--pur);margin-bottom:16px}
+.eyebrow::before,.legal-en::before{content:"";width:12px;height:10px;border:0;background:var(--ora);clip-path:polygon(0 0,100% 0,50% 100%);transform:none}
+.hero-lead,.sec-head p{color:var(--gray2)}
+.hero-lead strong{color:var(--gray)}
+.domain-head .en,.domain-title .en{font-family:var(--geo);font-weight:400;letter-spacing:.2em;color:var(--gray2)}
+
+/* ボタンとリンク */
+.btn{height:54px;padding:0 30px;border-radius:2px;background:var(--ora);color:#fff;font-weight:500;font-size:15px;letter-spacing:.08em;box-shadow:none;transition:background .2s}
+.btn:hover{background:var(--pur);color:#fff;transform:none}
+.link-quiet{color:var(--pur);border-bottom:2px solid var(--ora);padding-bottom:2px}
+.link-quiet:hover{color:var(--ora);border-color:var(--ora)}
+
+/* 面・カード */
+section.band-white{background:var(--cream2)}
+.card,section.band-white .card,.map-row,.domain,.thread,.how-step,.depth span{background:var(--card);border:0;box-shadow:0 0 0 1px rgba(71,20,148,.1);border-radius:4px}
+.how-step,.depth span,.jump a{border-radius:2px}
+.card h3,.offer-item h3,.aim-item h3{color:var(--pur)}
+.aim-item{border-left:2px solid var(--ora)}
+.offer-item{background:none;border-radius:0;border-top:2px solid var(--pur);padding:22px 0 0}
+.offer-item h3{font-size:19px}
+.map-dom{color:var(--pur)}
+.map-cell.is-out{color:var(--ora)}
+
+/* 実績の数字（トップの数字と同じ書体） */
+.proof{gap:56px}
+.proof .n{font-family:var(--geo);font-weight:300;font-size:64px;color:var(--pur)}
+.proof .n span{font-family:var(--min);font-weight:600;margin-left:6px}
+.proof .l{font-size:13px;color:var(--gray2);margin-top:12px}
+
+/* 進路探究マップ */
+.domain .domain-head,.domain.d1 .domain-head,.domain.d2 .domain-head,.domain.d3 .domain-head,.domain.d4 .domain-head{background:var(--cream2);border-bottom:1px solid var(--line)}
+.domain.d1 .domain-title,.domain.d2 .domain-title,.domain.d3 .domain-title,.domain.d4 .domain-title{border-bottom:2px solid var(--pur)}
+.thread .q{color:var(--pur)}
+.thread .out b,.chain .col.job .val{color:var(--ora)}
+.voice{background:var(--pur2);border-radius:4px}
+
+/* 相談の帯 */
+.cta{position:relative;background:var(--pur);color:var(--cream);border-radius:0;clip-path:polygon(0 0,100% 0,100% calc(100% - 40px),calc(100% - 52px) 100%,0 100%)}
+.cta::after{content:"";position:absolute;right:0;bottom:0;width:52px;height:40px;background:var(--ora);clip-path:polygon(100% 0,100% 100%,0 100%)}
+.cta h2{color:var(--cream);line-height:1.6}
+.cta p{color:rgba(246,242,229,.75)}
+.cta .btn:hover{background:var(--cream);color:var(--pur)}
+
+/* 規約・ポリシー */
+.legal-body h2{color:var(--pur)}
+.legal-body h2::before{background:var(--ora)}
+.legal-body a{color:var(--pur);border-bottom:1px solid var(--ora);text-decoration:none}
+.legal-meta,.map-note,.note{color:var(--gray2)}
+
+/* フッター（トップと同じ） */
+footer{background:var(--pur);color:var(--cream);padding:90px 0 40px;border:0;margin-top:0}
+footer .top{display:flex;justify-content:space-between;align-items:flex-start}
+footer .brand img{width:170px;display:block}
+footer .brand p{font-family:var(--min);font-weight:700;font-size:18px;margin-top:14px;letter-spacing:.04em}
+footer .brand span{display:block;font-size:13px;color:rgba(246,242,229,.65);margin-top:10px}
+footer .links{display:grid;grid-template-columns:repeat(2,auto);gap:10px 60px;font-size:14px}
+footer .links a:hover{color:var(--ora)}
+footer .bottom{display:flex;justify-content:space-between;margin-top:90px;padding-top:26px;border-top:1px solid rgba(246,242,229,.2);font-size:12px;color:rgba(246,242,229,.6);font-family:var(--geo);letter-spacing:.1em}
+
+@media (max-width:980px){
+ .wrap,main.wrap{width:calc(100% - 48px)}
+ .nav ul{display:none}
+ footer .top{flex-direction:column;gap:40px}
+ footer .bottom{flex-direction:column;gap:8px}
+}
+@media (max-width:560px){
+ :root{--gray2:#5c5850}
+ body{font-size:14px;line-height:1.9}
+ .wrap,main.wrap{width:calc(100% - 40px)}
+ .nav{height:68px}
+ .nav .logo span{font-size:16px}
+ .nav .btn{height:36px;padding:0 14px;font-size:12px}
+ .btn{height:50px;padding:0 24px;font-size:14px}
+ .proof{gap:28px}
+ .proof .n{font-size:48px}
+ footer{padding:56px 0 28px}
+ footer .brand img{width:120px}
+ footer .brand p{font-size:15px}
+ footer .links{gap:6px 28px;font-size:13px}
+ footer .bottom{margin-top:48px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

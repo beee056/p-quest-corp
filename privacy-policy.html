@@ -25,10 +25,7 @@
     <!-- Fonts: Zen角ゴシックNew(和文) / Zilla Slab(英字) / 約物半角 -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/yakuhanjp@3.4.1/dist/css/yakuhanjp.min.css">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Zilla+Slab:wght@500;600;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;family=Jost:wght@300;400&amp;display=swap" rel="stylesheet">
 
     <style>
         :root {
@@ -98,48 +95,6 @@
             background: rgba(247, 243, 229, 0.9);
             backdrop-filter: blur(10px);
             border-bottom: 1px solid var(--rule);
-        }
-
-        .nav-inner {
-            max-width: 1120px;
-            margin: 0 auto;
-            padding: 14px 24px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        @media (min-width: 768px) {
-            .nav-inner {
-                padding: 14px 48px;
-            }
-        }
-
-        .nav-logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            font-weight: 900;
-            font-size: 16px;
-            letter-spacing: 0.12em;
-            color: var(--purple);
-        }
-
-        .nav-mark {
-            height: 34px;
-            width: auto;
-        }
-
-        .nav-back {
-            font-size: 13px;
-            font-weight: 500;
-            letter-spacing: 0.1em;
-            color: var(--gray);
-            transition: color 0.25s;
-        }
-
-        .nav-back:hover {
-            color: var(--purple);
         }
 
         /* ---------- 本体 ---------- */
@@ -297,81 +252,29 @@
             padding: 44px 0 52px;
         }
 
-        .footer-inner {
-            max-width: 1120px;
-            margin: 0 auto;
-            padding: 0 24px;
-            display: flex;
-            flex-direction: column;
-            gap: 24px;
-            align-items: center;
-            text-align: center;
-        }
-
-        @media (min-width: 768px) {
-            .footer-inner {
-                flex-direction: row;
-                justify-content: space-between;
-                text-align: left;
-                padding: 0 48px;
-            }
-        }
-
-        .footer-brand {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-        }
-
-        .footer-mark {
-            height: 44px;
-            width: auto;
-        }
-
-        .footer-copy {
-            font-size: 11px;
-            color: var(--gray);
-            letter-spacing: 0.08em;
-            line-height: 1.8;
-        }
-
-        .footer-links {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 24px;
-            font-size: 12px;
-            font-weight: 500;
-            letter-spacing: 0.1em;
-            color: var(--gray);
-        }
-
-        .footer-links a:hover {
-            color: var(--purple);
-        }
-
         :focus-visible {
             outline: 2px solid var(--orange);
             outline-offset: 3px;
         }
+    
     </style>
+    <link rel="stylesheet" href="./subpage.css">
 <script defer src="/analytics.js"></script>
 </head>
 
 <body>
-    <!-- Navigation -->
-    <nav class="nav">
-        <div class="nav-inner">
-            <a href="./" class="nav-logo">
-                <span>PIVOT&amp;QUEST</span>
-            </a>
-            <a href="./" class="nav-back">← トップへ</a>
-        </div>
-    </nav>
+    <a class="skip-link" href="#main">本文へ移動</a>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="./" aria-label="PIVOT&amp;QUEST トップへ"><span>PIVOT&amp;QUEST</span></a>
+    <nav aria-label="メインナビゲーション"><ul><li><a href="./#about">私たちについて</a></li><li><a href="./#services">事業</a></li><li><a href="./#results">実績</a></li><li><a href="./for-schools.html">学校の方へ</a></li><li><a href="./company.html">会社概要</a></li></ul></nav>
+    <a class="btn p" href="./#contact">お問い合わせ</a>
+  </div>
+</header>
 
-    <main class="legal">
+    <main id="main" class="legal">
         <div class="wrap">
-            <span class="legal-en">Privacy Policy</span>
+
             <h1 class="legal-title">プライバシーポリシー</h1>
             <p class="legal-meta">最終更新：2026年7月3日　制定：株式会社PIVOT＆QUEST</p>
 
@@ -479,21 +382,15 @@
         </div>
     </main>
 
-    <!-- Footer -->
     <footer>
-        <div class="footer-inner">
-            <div class="footer-brand">
-                <img src="./logo.webp" alt="" class="footer-mark">
-                <p class="footer-copy">&copy; 2026 PIVOT&amp;QUEST Inc.<br>All Rights Reserved.</p>
-            </div>
-            <div class="footer-links">
-                <a href="./">トップ</a>
-                <a href="./privacy-policy.html">プライバシーポリシー</a>
-                <a href="./terms.html">サイト利用規約</a>
-                <a href="https://forms.gle/o3NBaoy7CoT4KCFY7" target="_blank" rel="noopener noreferrer">お問い合わせ</a>
-            </div>
-        </div>
-    </footer>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><img src="./public/assets/img/top/pnq.png" alt="PnQ" loading="lazy"><p>株式会社PIVOT&amp;QUEST</p><span>茨城県つくば市　設立 2025.10.10</span></div>
+      <nav class="links" aria-label="サイト内リンク"><a href="https://lp.p-quest.com/" rel="noopener noreferrer" target="_blank">LIGHTHOUSE</a><a href="./company.html">会社概要</a><a href="./for-schools.html">学校の方へ</a><a href="./company.html#faq">よくある質問</a><a href="https://classnavi.p-quest.com/" rel="noopener noreferrer" target="_blank">ClassNavi</a><a href="https://note.com/veintiuno" rel="noopener noreferrer" target="_blank">公式note</a><a href="https://compass.p-quest.com/" rel="noopener noreferrer" target="_blank">Scholar Compass</a><a href="./privacy-policy.html">プライバシーポリシー</a><a href="./sublingo.html">SubLingo</a><a href="./terms.html">利用規約</a><a href="https://juku.p-quest.com/" rel="noopener noreferrer" target="_blank">塾の分析ノート</a></nav>
+    </div>
+    <div class="bottom"><span>© PIVOT&amp;QUEST Inc.</span><span>想いを言葉に。言葉を未来へ。</span></div>
+  </div>
+</footer>
 </body>
 
 </html>

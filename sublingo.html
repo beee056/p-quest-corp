@@ -28,13 +28,49 @@
 <meta name="twitter:image" content="https://p-quest.com/og-image.jpg">
 <link rel="icon" href="/favicon.svg">
 <style>
-*{box-sizing:border-box}html{color-scheme:light}body{margin:0;color:#182236;background:#f8fafb;font:1rem/1.8 system-ui,sans-serif}a{color:#254880;text-underline-offset:.25em}header,main,footer{width:min(1080px,90%);margin:auto}header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 0}header{border-bottom:1px solid #cbd5dd}header a:first-child{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:inherit;font-weight:750}header img{width:32px}section{padding:clamp(2.5rem,6vw,5rem) 0}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(1.8rem,5vw,4rem)}h1,h2,h3,p{margin:0}h1{font-size:clamp(3.5rem,8vw,6rem);letter-spacing:-.07em;line-height:1.1}h2{font-size:clamp(1.75rem,4vw,2.5rem);line-height:1.4}.lead{font-weight:700;font-size:1.4rem;margin:1rem 0}.hero a{display:inline-block;margin-top:1.2rem}.example{padding:clamp(1.4rem,4vw,3rem);background:#112338;color:#edf7ff;border-radius:1rem;border-top:5px solid #54d8ca}.example small{color:#a9d9e7}.english{margin:1.6rem 0 .15rem;font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.5}.english strong{color:#7ef2d6;border-bottom:2px dotted}.example details{border-top:1px solid #425563;padding-top:1rem;margin-top:1.5rem}.example summary{cursor:pointer;color:#a7f5e2}.example details p{margin-top:.6rem}.pricing{border-top:1px solid #cbd5dd}.cards{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin:1.6rem 0}.card{padding:1.5rem 1.8rem;background:white;border:1px solid #cdd7df;border-radius:.7rem}.card h3{font-size:1.45rem}.price{font-size:1.15rem;font-weight:700;margin:.4rem 0}.card ul{padding-left:1.2rem}.note{color:#40516a}.contact{border-top:1px solid #cbd5dd}.contact p{margin:.8rem 0}footer{border-top:1px solid #cbd5dd;flex-wrap:wrap}@media(max-width:720px){.hero,.cards{grid-template-columns:1fr}.card{padding:1.3rem}header{font-size:.9rem}}
+*{box-sizing:border-box}html{color-scheme:light}h1,h2,h3,p{margin:0}
+main{width:min(1080px,calc(100% - 120px));margin:auto}
+section{padding:clamp(2.5rem,6vw,5rem) 0}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(1.8rem,5vw,4rem);border-top:1px solid var(--line)}
+main .hero h1,h1{font-family:var(--geo);font-weight:300;color:var(--pur);font-size:clamp(3.5rem,8vw,6rem);letter-spacing:-.02em;line-height:1.1}
+h2{font-family:var(--min);font-weight:600;color:var(--pur);font-size:clamp(1.6rem,3.6vw,2.4rem);line-height:1.5;letter-spacing:.06em}
+h3{font-family:var(--min);font-weight:600;color:var(--pur);letter-spacing:.06em}
+main a{color:var(--pur);text-decoration:none;border-bottom:1px solid var(--ora)}
+.lead{font-family:var(--min);font-weight:600;color:var(--gray);font-size:1.4rem;margin:1rem 0;line-height:1.7}
+.hero a{display:inline-block;margin-top:1.2rem}
+.example{padding:clamp(1.4rem,4vw,3rem);background:var(--pur);color:var(--cream);border-radius:0;border-top:4px solid var(--ora)}
+.example small{color:rgba(246,242,229,.7)}
+.english{margin:1.6rem 0 .15rem;font-family:var(--geo);font-weight:400;font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.5;letter-spacing:0}
+.english strong{color:var(--cream);font-weight:400;border-bottom:2px solid var(--ora)}
+.example details{border-top:1px solid rgba(246,242,229,.25);padding-top:1rem;margin-top:1.5rem}
+.example summary{cursor:pointer;color:var(--cream)}
+.example details p{margin-top:.6rem}
+.pricing,.contact{border-top:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin:1.6rem 0}
+.card{padding:1.5rem 1.8rem;background:var(--card);box-shadow:0 0 0 1px rgba(71,20,148,.1);border-radius:4px}
+.card h3{font-size:1.45rem}
+.price{font-size:1.1rem;font-weight:700;margin:.4rem 0;color:var(--ora)}
+.card ul{padding-left:1.2rem}
+.note{color:var(--gray2)}
+.contact p{margin:.8rem 0}
+@media(max-width:980px){main{width:calc(100% - 48px)}}
+@media(max-width:720px){.hero,.cards{grid-template-columns:1fr}.card{padding:1.3rem}}
+@media(max-width:560px){main{width:calc(100% - 40px)}}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;family=Jost:wght@300;400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./subpage.css">
 <script defer src="/analytics.js"></script>
 </head>
 <body>
-<header><a href="/"><img src="/favicon.svg" alt="">PIVOT&amp;QUEST</a><a href="#contact">お問い合わせ</a></header>
-<main>
+<a class="skip-link" href="#main">本文へ移動</a>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="./" aria-label="PIVOT&amp;QUEST トップへ"><span>PIVOT&amp;QUEST</span></a>
+    <nav aria-label="メインナビゲーション"><ul><li><a href="./#about">私たちについて</a></li><li><a href="./#services">事業</a></li><li><a href="./#results">実績</a></li><li><a href="./for-schools.html">学校の方へ</a></li><li><a href="./company.html">会社概要</a></li></ul></nav>
+    <a class="btn p" href="#contact">お問い合わせ</a>
+  </div>
+</header>
+<main id="main">
 <section class="hero"><div><h1 lang="en">SubLingo</h1><p class="lead">好きな動画の、気になるひと言を教材に。</p><p>YouTubeの英語字幕と日本語訳を並べて表示するChrome拡張機能です。単語にカーソルを合わせると動画が一時停止。意味を確かめて、同じ場面から続きを楽しめます。</p><a href="#plans">機能と料金を見る</a></div>
 <div class="example"><small>字幕の表示例</small><p class="english" lang="en">I finally got the <strong>hang</strong> of it.</p><p>ようやくコツがつかめたよ。</p><details><summary>この場面での「hang」の意味を見る</summary><p><b lang="en">get the hang of</b> は「〜のコツをつかむ」。ここでは練習して、やっとやり方が分かったという意味です。</p></details></div></section>
 <section class="pricing" id="plans"><h2>無料版とProの機能・料金</h2><div class="cards">
@@ -42,5 +78,13 @@
 <article class="card"><h3>SubLingo Pro</h3><p class="price">月額2.99米ドル ／ 買い切り34.99米ドル</p><ul><li>無料版の機能に加えてPrime Videoに対応</li><li>発音の読み上げ、単語帳を300件に拡張</li><li>AI詳細解説の拡張機能内の回数制限を解除</li></ul><p>月額は購入時と以降毎月、買い切りは購入時に1回請求します。</p></article></div>
 <p class="note">AI詳細解説にはご自身のGemini APIキーが必要です。Google側の利用条件・上限が適用されます。Prime Videoで日本語字幕のみの作品は、外部英語字幕を読み込むか、日本語からの機械翻訳を任意で有効にできます。</p></section>
 <section class="contact" id="contact"><h2>提供元・お問い合わせ</h2><p>SubLingoは株式会社PIVOT＆QUESTが開発・運営しています。Chrome ウェブストアでの一般配布は公開準備中です。</p><a href="mailto:info@p-quest.com?subject=SubLingoについて">SubLingoについてメールで問い合わせる</a></section>
-</main><footer><a href="/">株式会社PIVOT＆QUEST</a><a href="/sublingo-privacy.html">SubLingo プライバシーポリシー</a><a href="/#company">会社概要</a></footer>
+</main><footer>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><img src="./public/assets/img/top/pnq.png" alt="PnQ" loading="lazy"><p>株式会社PIVOT&amp;QUEST</p><span>茨城県つくば市　設立 2025.10.10</span></div>
+      <nav class="links" aria-label="サイト内リンク"><a href="https://lp.p-quest.com/" rel="noopener noreferrer" target="_blank">LIGHTHOUSE</a><a href="./company.html">会社概要</a><a href="./for-schools.html">学校の方へ</a><a href="./company.html#faq">よくある質問</a><a href="https://classnavi.p-quest.com/" rel="noopener noreferrer" target="_blank">ClassNavi</a><a href="https://note.com/veintiuno" rel="noopener noreferrer" target="_blank">公式note</a><a href="https://compass.p-quest.com/" rel="noopener noreferrer" target="_blank">Scholar Compass</a><a href="./privacy-policy.html">プライバシーポリシー</a><a href="./sublingo.html">SubLingo</a><a href="./terms.html">利用規約</a><a href="https://juku.p-quest.com/" rel="noopener noreferrer" target="_blank">塾の分析ノート</a></nav>
+    </div>
+    <div class="bottom"><span>© PIVOT&amp;QUEST Inc.</span><span>想いを言葉に。言葉を未来へ。</span></div>
+  </div>
+</footer>
 </body></html>

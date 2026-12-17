@@ -16,15 +16,30 @@
 <link rel="canonical" href="https://p-quest.com/sublingo-privacy.html">
 <link rel="icon" href="/favicon.svg">
 <style>
-body{max-width:52rem;margin:auto;padding:1.5rem clamp(1rem,4vw,3rem) 4rem;font:1rem/1.8 system-ui,sans-serif;color:#182236;background:#fafcfd;overflow-wrap:anywhere}
-a{color:#254880;text-underline-offset:.22em}nav,footer{padding:1rem 0;border-bottom:1px solid #cbd5dd}
-h1,h2,h3{line-height:1.4}h1{margin-top:2rem}h2{margin-top:3rem;border-top:1px solid #cbd5dd;padding-top:1.5rem}h3{margin-top:2rem}
-li{margin:.45rem 0}ul,ol{padding-inline-start:1.5rem}footer{margin-top:2rem}
+main{width:min(52rem,calc(100% - 48px));margin:auto;padding:1rem 0 5rem}
+.crumb{padding:1rem 0;border-bottom:1px solid var(--line);font-size:14px}
+main a{color:var(--pur);text-decoration:none;border-bottom:1px solid var(--ora)}
+h1,h2,h3{font-family:var(--min);font-weight:600;color:var(--pur);line-height:1.5;letter-spacing:.06em}
+h1{margin-top:2rem;font-size:clamp(1.5rem,3.6vw,2.2rem)}
+h2{margin-top:3rem;border-top:1px solid var(--line);padding-top:1.5rem;font-size:1.5rem}
+h3{margin-top:2rem;font-size:1.15rem}
+li{margin:.45rem 0}ul,ol{padding-inline-start:1.5rem}
+code{font-size:.9em;background:var(--cream2);padding:.05em .35em;border-radius:2px}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;family=Jost:wght@300;400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./subpage.css">
 <script defer src="/analytics.js"></script>
 </head><body>
-<nav><a href="/sublingo.html">SubLingo 商品ページ</a></nav>
-<main>
+<a class="skip-link" href="#main">本文へ移動</a>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="./" aria-label="PIVOT&amp;QUEST トップへ"><span>PIVOT&amp;QUEST</span></a>
+    <nav aria-label="メインナビゲーション"><ul><li><a href="./#about">私たちについて</a></li><li><a href="./#services">事業</a></li><li><a href="./#results">実績</a></li><li><a href="./for-schools.html">学校の方へ</a></li><li><a href="./company.html">会社概要</a></li></ul></nav>
+    <a class="btn p" href="./#contact">お問い合わせ</a>
+  </div>
+</header>
+<main id="main">
+<nav class="crumb" aria-label="パンくず"><a href="/sublingo.html">SubLingo 商品ページ</a></nav>
 <h1>SubLingo プライバシーポリシー</h1>
 <p>株式会社PIVOT＆QUESTが提供するChrome拡張機能「SubLingo」の利用者情報の取り扱いについて説明します。</p>
 <p>最終更新日 / Last updated: <time datetime="2026-11-29">2026-11-29</time> · <a href="#english" lang="en">Read in English</a></p>
@@ -130,5 +145,13 @@ li{margin:.45rem 0}ul,ol{padding-inline-start:1.5rem}footer{margin-top:2rem}
 
 <h3>5. Contact</h3><p>For privacy questions, contact PIVOT &amp; QUEST Inc. at <a href="mailto:info@p-quest.com">info@p-quest.com</a>.</p>
 </section></main>
-<footer><a href="/sublingo.html">SubLingo 商品ページに戻る</a></footer>
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><img src="./public/assets/img/top/pnq.png" alt="PnQ" loading="lazy"><p>株式会社PIVOT&amp;QUEST</p><span>茨城県つくば市　設立 2025.10.10</span></div>
+      <nav class="links" aria-label="サイト内リンク"><a href="https://lp.p-quest.com/" rel="noopener noreferrer" target="_blank">LIGHTHOUSE</a><a href="./company.html">会社概要</a><a href="./for-schools.html">学校の方へ</a><a href="./company.html#faq">よくある質問</a><a href="https://classnavi.p-quest.com/" rel="noopener noreferrer" target="_blank">ClassNavi</a><a href="https://note.com/veintiuno" rel="noopener noreferrer" target="_blank">公式note</a><a href="https://compass.p-quest.com/" rel="noopener noreferrer" target="_blank">Scholar Compass</a><a href="./privacy-policy.html">プライバシーポリシー</a><a href="./sublingo.html">SubLingo</a><a href="./terms.html">利用規約</a><a href="https://juku.p-quest.com/" rel="noopener noreferrer" target="_blank">塾の分析ノート</a></nav>
+    </div>
+    <div class="bottom"><span>© PIVOT&amp;QUEST Inc.</span><span>想いを言葉に。言葉を未来へ。</span></div>
+  </div>
+</footer>
 </body></html>
