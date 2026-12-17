@@ -288,77 +288,157 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--ora);outline-offse
  footer .bottom{flex-direction:column;gap:8px}
 }
 @media (max-width:560px){.stats{grid-template-columns:1fr}.hero h1{font-size:30px}.statement h2{font-size:30px}}
+
+.peng-sp{display:none}
+@media (max-width:980px){
+ body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict}
+}
+@media (max-width:560px){
+ :root{--gray2:#5c5850}
+ body{font-size:14px;line-height:1.9;letter-spacing:.03em}
+ .wrap{width:calc(100% - 40px)}
+ .nav{height:68px}
+ .nav .logo{gap:8px}
+ .nav .logo img{width:34px;height:34px}
+ .nav .logo span{font-size:14px}
+ .nav .btn{height:36px;padding:0 14px;font-size:12px}
+ .btn{height:48px;padding:0 20px;font-size:14px}
+ .lbl{font-size:11px;letter-spacing:.16em}
+ .kicker{font-size:12px}
+ .hero{padding-bottom:52px}
+ .hero .peng{display:none}
+ .hero .in{margin:0 20px;padding-top:24px}
+ .hero .lock{display:flex;align-items:center;gap:18px}
+ .hero .peng-sp{display:block;width:104px;height:auto;flex:none}
+ .hero .pnq{width:150px}
+ .hero .co{font-size:15px;margin-top:10px}
+ .hero .rule{width:40px;margin:30px 0 22px}
+ .hero h1{font-size:25px;line-height:1.6}
+ .hero .lead{font-size:14px;margin-top:14px}
+ .hero .btns{flex-direction:column;align-items:stretch;gap:10px;margin-top:26px}
+ .hero .meta{margin-top:26px;gap:18px}
+ .statement{padding:84px 20px 64px}
+ .statement h2{font-size:min(22px,5.8vw);white-space:nowrap;letter-spacing:.02em}
+ .statement .body{margin-top:22px;font-size:14px;line-height:1.95}
+ .statement .body span+span{margin-top:10px}
+ .statement .tri.t1{width:44px!important;height:38px!important;left:20px!important;top:26px!important}
+ .statement .tri.t2{width:24px!important;height:26px!important;right:24px!important;left:auto!important;top:34px!important}
+ .statement .tri.t3{width:22px!important;height:19px!important;right:24px!important;bottom:26px!important}
+ .sec{padding:64px 0}
+ .statement + .sec{padding-top:8px}
+ .head{gap:10px}
+ .head h2{font-size:22px;margin-top:8px}
+ .head p{font-size:13px}
+ .biz{gap:16px;margin-top:26px}
+ .card .art{height:150px}
+ .card .art .ic{width:96px;height:96px}
+ .card .b{padding:20px 20px 22px}
+ .card h3{font-size:19px}
+ .card p{font-size:13px;min-height:0;margin-top:6px}
+ .card a{font-size:13px;margin-top:12px}
+ .results{padding:96px 0 64px;clip-path:polygon(0 36px,100% 0,100% 100%,0 100%)}
+ .results .head p{color:rgba(246,242,229,.85)}
+ .stats{grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+ .st{padding:20px 16px 18px}
+ .st .n{font-size:36px}
+ .st .n small{font-size:14px;margin-left:3px}
+ .st b{font-size:12.5px;margin-top:12px;line-height:1.6}
+ .st span{font-size:11px;line-height:1.6;margin-top:4px;color:rgba(246,242,229,.85)}
+ .founder{gap:24px}
+ .founder .pic{width:100%;max-width:300px;height:300px;margin-inline:auto}
+ .founder .pic .s1{width:270px;height:260px;left:0;top:30px}
+ .founder .pic .s2{width:90px;height:80px;left:196px;top:8px}
+ .founder .pic img{height:290px;left:50%;transform:translateX(-50%)}
+ .founder .txt{font-size:14px;margin-top:14px}
+ .founder .kicker+.txt{margin-top:16px!important}
+ .founder .name{font-size:22px;margin-top:22px}
+ .founder .name span{font-size:12px}
+ .founder li{font-size:12px}
+ .founder .btn{margin-top:22px}
+ .cta{padding:64px 0 72px}
+ .cta .peng{display:none}
+ .cta .lines{font-size:17px;line-height:1.85;margin-top:16px}
+ .cta p.close{font-size:14px;margin-top:18px}
+ .cta .btns{flex-direction:column;align-items:stretch;gap:10px;margin-top:26px}
+ footer{padding:56px 0 28px}
+ footer .top{gap:28px}
+ footer .brand img{width:120px}
+ footer .brand p{font-size:16px}
+ footer .brand span{font-size:12px;color:rgba(246,242,229,.85)}
+ footer .links{gap:6px 28px;font-size:13px}
+ footer .bottom{margin-top:40px;color:rgba(246,242,229,.8)}
+}
 </style>
 <script defer src="/analytics.js"></script>
 </head>
 <body>
-<a class="skip-link" href="#top">本文へ移動</a>
+<a class="skip-link" href="#top">本文へ<wbr>移動</a>
 <header class="hero" id="top">
   <img class="peng" src="./public/assets/img/top/peng-fill.png" alt="">
   <div class="wrap nav">
     <a class="logo" href="./" aria-label="PIVOT&amp;QUEST トップへ"><img src="./public/assets/img/top/peng-head.png" alt=""><span>PIVOT&amp;QUEST</span></a>
-    <nav aria-label="メインナビゲーション"><ul><li><a href="#about">私たちについて</a></li><li><a href="#services">事業</a></li><li><a href="#results">実績</a></li><li><a href="./for-schools.html">学校の方へ</a></li><li><a href="./company.html">会社概要</a></li></ul></nav>
+    <nav aria-label="メインナビゲーション"><ul><li><a href="#about">私たちに<wbr>ついて</a></li><li><a href="#services">事業</a></li><li><a href="#results">実績</a></li><li><a href="./for-schools.html">学校の<wbr>方へ</a></li><li><a href="./company.html">会社概要</a></li></ul></nav>
     <a class="btn p" href="#contact">お問い合わせ</a>
   </div>
   <div class="in">
-    <img class="pnq" src="./public/assets/img/top/pnq.png" alt="PnQ">
-    <p class="co">株式会社PIVOT&amp;QUEST</p>
+    <div class="lock"><img class="peng-sp" src="./public/assets/img/top/peng-sp.webp" alt="" width="300" height="360"><div><img class="pnq" src="./public/assets/img/top/pnq.png" alt="PnQ">
+    <p class="co">株式会社PIVOT&amp;QUEST</p></div></div>
     <div class="rule"></div>
-    <h1 class="min">想いを言葉に。<br>言葉を未来へ。</h1>
-    <p class="lead">一人への深い伴走を、学校の授業と教育システムへ。問いを起点に、選択と行動をつくります。</p>
-    <div class="btns"><a class="btn o" href="https://lp.p-quest.com/" rel="noopener noreferrer" target="_blank">総合型選抜の相談</a><a class="btn p" href="https://forms.gle/o3NBaoy7CoT4KCFY7" rel="noopener noreferrer" target="_blank">学校・協業について相談する</a></div>
+    <h1 class="min">想いを<wbr>言葉に。<br>言葉を<wbr>未来へ。</h1>
+    <p class="lead">一人への<wbr>深い<wbr>伴走を、<wbr>学校の<wbr>授業と<wbr>教育システムへ。<wbr>問いを<wbr>起点に、<wbr>選択と<wbr>行動を<wbr>つくります。</p>
+    <div class="btns"><a class="btn o" href="https://lp.p-quest.com/" rel="noopener noreferrer" target="_blank">総合型選抜の<wbr>相談</a><a class="btn p" href="https://forms.gle/o3NBaoy7CoT4KCFY7" rel="noopener noreferrer" target="_blank">学校・協業に<wbr>ついて<wbr>相談する</a></div>
     <div class="meta"><span class="lbl">TSUKUBA, IBARAKI</span><span class="lbl">SINCE 2025.10.10</span></div>
   </div>
 </header>
 
 <main>
 <section class="statement" id="about">
-  <div class="tri" style="width:120px;height:104px;left:12%;top:150px;clip-path:polygon(0 0,100% 30%,40% 100%)"></div>
-  <div class="tri" style="width:56px;height:62px;right:11%;top:200px;clip-path:polygon(0 100%,60% 0,100% 80%);background:var(--pur)"></div>
-  <div class="tri" style="width:40px;height:34px;right:22%;bottom:150px;clip-path:polygon(0 0,100% 0,50% 100%)"></div>
+  <div class="tri t1" style="width:120px;height:104px;left:12%;top:150px;clip-path:polygon(0 0,100% 30%,40% 100%)"></div>
+  <div class="tri t2" style="width:56px;height:62px;right:11%;top:200px;clip-path:polygon(0 100%,60% 0,100% 80%);background:var(--pur)"></div>
+  <div class="tri t3" style="width:40px;height:34px;right:22%;bottom:150px;clip-path:polygon(0 0,100% 0,50% 100%)"></div>
   <h2 class="min" lang="en">Fake it till you make it.</h2>
-  <p class="body"><span>私も、一歩を踏み出すのが怖い人間でした。</span><span>けれど、新しい土地、新しい経験、新しい出会い、新しい挑戦が教えてくれました。動いて失敗しても、怖くはないのだと。</span><span>だから、できるふりから始めていい。考えてみたら違った、でもいい。</span><span>昨日までしなかったこと。いつもなら面倒だと思うこと。やってみたいのに、動き出せずにいること。</span><span>そのどれかひとつを、今日、始めてみませんか。</span></p>
+  <p class="body"><span>私も、<wbr>一歩を<wbr>踏み出すのが<wbr>怖い<wbr>人間でした。</span><span>けれど、<wbr>新しい<wbr>土地、<wbr>新しい<wbr>経験、<wbr>新しい<wbr>出会い、<wbr>新しい<wbr>挑戦が<wbr>教えてくれました。<wbr>動いて<wbr>失敗しても、<wbr>怖くは<wbr>ないのだと。</span><span>だから、<wbr>できる<wbr>ふりから<wbr>始めていい。<wbr>考えてみたら<wbr>違った、<wbr>でも<wbr>いい。</span><span>昨日までしなかった<wbr>こと。<wbr>いつもなら<wbr>面倒だと<wbr>思う<wbr>こと。<wbr>やってみたいのに、<wbr>動き出せずに<wbr>いる<wbr>こと。</span><span>その<wbr>どれか<wbr>ひとつを、<wbr>今日、<wbr>始めてみませんか。</span></p>
 </section>
 
 <section class="sec" id="services">
   <div class="wrap">
     <div class="head">
-      <div><p class="kicker">事業</p><h2 class="min">現場から生まれた、3つの事業。</h2></div>
-      <p>一人への伴走から、学校の授業、教育システムまで。中心にあるのはいつも教育現場です。</p>
+      <div><p class="kicker">事業</p><h2 class="min">現場から<wbr>生まれた、<wbr>3つの<wbr>事業。</h2></div>
+      <p>一人への<wbr>伴走から、<wbr>学校の<wbr>授業、<wbr>教育システムまで。<wbr>中心に<wbr>あるのは<wbr>いつも<wbr>教育現場です。</p>
     </div>
     <div class="biz">
       <div class="card"><div class="art" style="background:#e3dcee"><svg class="f" viewBox="0 0 380 250" preserveAspectRatio="none"><polygon points="0,250 0,150 90,250" fill="#d3c8e6"/><polygon points="380,0 280,0 380,95" fill="#f35814"/></svg><img class="ic" src="./public/assets/img/top/icons/quest.svg" alt=""></div>
-        <div class="b"><h3 class="min">探究・キャリア教育</h3><p>学校ごとに、探究とキャリアの授業を設計・実施します。</p><a href="./for-schools.html">学校の方へ</a></div></div>
+        <div class="b"><h3 class="min">探究・キャリア教育</h3><p>学校ごとに、<wbr>探究と<wbr>キャリアの<wbr>授業を<wbr>設計・<wbr>実施します。</p><a href="./for-schools.html">学校の<wbr>方へ</a></div></div>
       <div class="card"><div class="art" style="background:#fbe5d8"><svg class="f" viewBox="0 0 380 250" preserveAspectRatio="none"><polygon points="0,250 0,150 90,250" fill="#f6cdb5"/><polygon points="380,0 280,0 380,95" fill="#471494"/></svg><img class="ic" src="./public/assets/img/top/icons/lighthouse.svg" alt=""></div>
-        <div class="b"><h3 class="min">LIGHTHOUSE</h3><p>総合型選抜対策の専門塾。自己分析から志望理由書、小論文、面接まで一人ひとりに伴走します。</p><a href="https://lp.p-quest.com/" rel="noopener noreferrer" target="_blank">LIGHTHOUSEを見る</a></div></div>
+        <div class="b"><h3 class="min">LIGHTHOUSE</h3><p>総合型選抜対策の<wbr>専門塾。<wbr>自己分析から<wbr>志望理由書、<wbr>小論文、<wbr>面接まで<wbr>一人ひとりに<wbr>伴走します。</p><a href="https://lp.p-quest.com/" rel="noopener noreferrer" target="_blank">LIGHTHOUSEを<wbr>見る</a></div></div>
       <div class="card"><div class="art" style="background:#471494"><svg class="f" viewBox="0 0 380 250" preserveAspectRatio="none"><polygon points="0,250 0,150 90,250" fill="#5b2aa8"/><polygon points="380,0 280,0 380,95" fill="#f35814"/></svg><img class="ic" src="./public/assets/img/top/icons/classnavi-cream.svg" alt=""></div>
-        <div class="b"><h3 class="min">ClassNavi</h3><p>学校・塾の運営を、記録と共有から支えるシステムです。</p><a href="https://classnavi.p-quest.com/" rel="noopener noreferrer" target="_blank">ClassNaviを見る</a></div></div>
+        <div class="b"><h3 class="min">ClassNavi</h3><p>学校・塾の<wbr>運営を、<wbr>記録と<wbr>共有から<wbr>支える<wbr>システムです。</p><a href="https://classnavi.p-quest.com/" rel="noopener noreferrer" target="_blank">ClassNaviを<wbr>見る</a></div></div>
     </div>
   </div>
 </section>
 
 <section class="results" id="results">
   <div class="wrap">
-    <div class="head"><div><p class="kicker">実績</p><h2 class="min">現場の実績</h2></div><p>※数値は2026年12月時点の当社集計です。</p></div>
+    <div class="head"><div><p class="kicker">実績</p><h2 class="min">現場の<wbr>実績</h2></div><p>※数値は<wbr>2026年12月時点の<wbr>当社集計です。</p></div>
     <div class="stats">
-      <div class="st"><p class="n">84<small>/94件</small></p><b>総合型選抜の合格</b><span>2022〜2026年</span></div>
-      <div class="st"><p class="n">6<small>年連続</small></p><b>慶應SFCに合格</b><span>合格者を輩出</span></div>
-      <div class="st"><p class="n">4.94</p><b>口コミ評価</b><span>95件の平均（5点満点）</span></div>
-      <div class="st"><p class="n">160<small>名</small></p><b>探究授業を企画・実施</b><span>学校での取り組み</span></div>
+      <div class="st"><p class="n">84<small>/94件</small></p><b>総合型選抜の<wbr>合格</b><span>2022〜2026年</span></div>
+      <div class="st"><p class="n">6<small>年連続</small></p><b>慶應SFCに<wbr>合格</b><span>合格者を<wbr>輩出</span></div>
+      <div class="st"><p class="n">4.94</p><b>口コミ評価</b><span>95件の<wbr>平均<wbr>（5点満点）</span></div>
+      <div class="st"><p class="n">160<small>名</small></p><b>探究授業を<wbr>企画・実施</b><span>学校での<wbr>取り組み</span></div>
     </div>
   </div>
 </section>
 
 <section class="sec" id="founder">
   <div class="wrap founder">
-    <div class="pic"><div class="poly s1"></div><div class="poly s2"></div><img src="./public/assets/img/founder-illust.webp" alt="代表 田邊勇人のイラスト"></div>
+    <div class="pic"><div class="poly s1"></div><div class="poly s2"></div><picture><source media="(max-width:560px)" srcset="./public/assets/img/founder-sp.webp"><img src="./public/assets/img/founder-illust.webp" alt="代表 田邊勇人のイラスト"></picture></div>
     <div>
-      <p class="kicker">代表について</p>
-      <p class="txt" style="margin-top:28px">私は、最初から教育をやりたかったわけではありません。社会人になってから、「もっと早く考えておけばよかった」と何度も思いました。逃げて助かったこともあるし、あとからやり直したこともあります。</p>
-      <p class="txt">答えを教えることが、教育の仕事だとは思っていません。大切なのは、自分の選択を一度立ち止まって見る習慣です。誠実に、泥臭く、その時間を一緒につくっていきます。</p>
+      <p class="kicker">代表に<wbr>ついて</p>
+      <p class="txt" style="margin-top:28px">私は、<wbr>最初から<wbr>教育を<wbr>やりたかったわけではありません。<wbr>社会人に<wbr>なってから、<wbr>「もっと<wbr>早く<wbr>考えておけば<wbr>よかった」と<wbr>何度も<wbr>思いました。<wbr>逃げて<wbr>助かったことも<wbr>あるし、<wbr>あとから<wbr>やり直した<wbr>ことも<wbr>あります。</p>
+      <p class="txt">答えを<wbr>教える<wbr>ことが、<wbr>教育の<wbr>仕事だとは<wbr>思っていません。<wbr>大切なのは、<wbr>自分の<wbr>選択を<wbr>一度<wbr>立ち止まって<wbr>見る<wbr>習慣です。<wbr>誠実に、<wbr>泥臭く、<wbr>その<wbr>時間を<wbr>一緒に<wbr>つくっていきます。</p>
       <p class="name">田邊 勇人<span>代表取締役</span></p>
-      <ul><li>指導歴10年</li><li>生徒約250名規模の現場を運営</li><li>大学生チューター約40名を育成</li></ul>
-      <a class="btn p" href="https://note.com/veintiuno" rel="noopener noreferrer" target="_blank">代表のnoteを読む</a>
+      <ul><li>指導歴10年</li><li>生徒約250名規模の<wbr>現場を<wbr>運営</li><li>大学生チューター約40名を<wbr>育成</li></ul>
+      <a class="btn p" href="https://note.com/veintiuno" rel="noopener noreferrer" target="_blank">代表の<wbr>noteを<wbr>読む</a>
     </div>
   </div>
 </section>
@@ -367,8 +447,8 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--ora);outline-offse
   <img class="peng" src="./public/assets/img/top/peng-line.png" alt="">
   <div class="wrap">
     <p class="kicker">お問い合わせ</p>
-    <p class="min lines"><span>何から手をつけたらいいか、わからない。</span><span>自分が何を望んでいるのかも、わからない。</span><span>成長とは何なのかも、まだわからない。</span><span>それでも、気持ちはある。</span></p>
-    <p class="close">そんな人こそ、気軽に来てください。ひとつでもヒントを持って帰ってもらえたら、それで十分です。</p>
+    <p class="min lines"><span>何から<wbr>手を<wbr>つけたら<wbr>いいか、<wbr>わからない。</span><span>自分が<wbr>何を<wbr>望んでいるのかも、<wbr>わからない。</span><span>成長とは<wbr>何なのかも、<wbr>まだ<wbr>わからない。</span><span>それでも、<wbr>気持ちは<wbr>ある。</span></p>
+    <p class="close">そんな<wbr>人こそ、<wbr>気軽に<wbr>来てください。<wbr>ひとつでも<wbr>ヒントを<wbr>持って<wbr>帰って<wbr>もらえたら、<wbr>それで<wbr>十分です。</p>
     <div class="btns"><a class="btn o" href="https://forms.gle/o3NBaoy7CoT4KCFY7" rel="noopener noreferrer" target="_blank">お問い合わせフォーム</a><a class="btn p" href="https://lin.ee/brTdUGs" rel="noopener noreferrer" target="_blank">公式LINE</a></div>
   </div>
 </section>
@@ -378,10 +458,10 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--ora);outline-offse
 <footer>
   <div class="wrap">
     <div class="top">
-      <div class="brand"><img src="./public/assets/img/top/pnq.png" alt="PnQ" loading="lazy"><p>株式会社PIVOT&amp;QUEST</p><span>茨城県つくば市　設立 2025.10.10</span></div>
-      <nav class="links" aria-label="サイト内リンク"><a href="https://lp.p-quest.com/" rel="noopener noreferrer" target="_blank">LIGHTHOUSE</a><a href="./company.html">会社概要</a><a href="./for-schools.html">学校の方へ</a><a href="./company.html#faq">よくある質問</a><a href="https://classnavi.p-quest.com/" rel="noopener noreferrer" target="_blank">ClassNavi</a><a href="https://note.com/veintiuno" rel="noopener noreferrer" target="_blank">公式note</a><a href="https://compass.p-quest.com/" rel="noopener noreferrer" target="_blank">Scholar Compass</a><a href="./privacy-policy.html">プライバシーポリシー</a><a href="./sublingo.html">SubLingo</a><a href="./terms.html">利用規約</a><a href="https://juku.p-quest.com/" rel="noopener noreferrer" target="_blank">塾の分析ノート</a></nav>
+      <div class="brand"><img src="./public/assets/img/top/pnq.png" alt="PnQ" loading="lazy"><p>株式会社PIVOT&amp;QUEST</p><span>茨城県つくば<wbr>市　設立 2025.10.10</span></div>
+      <nav class="links" aria-label="サイト内リンク"><a href="https://lp.p-quest.com/" rel="noopener noreferrer" target="_blank">LIGHTHOUSE</a><a href="./company.html">会社概要</a><a href="./for-schools.html">学校の<wbr>方へ</a><a href="./company.html#faq">よく<wbr>ある<wbr>質問</a><a href="https://classnavi.p-quest.com/" rel="noopener noreferrer" target="_blank">ClassNavi</a><a href="https://note.com/veintiuno" rel="noopener noreferrer" target="_blank">公式note</a><a href="https://compass.p-quest.com/" rel="noopener noreferrer" target="_blank">Scholar Compass</a><a href="./privacy-policy.html">プライバシーポリシー</a><a href="./sublingo.html">SubLingo</a><a href="./terms.html">利用規約</a><a href="https://juku.p-quest.com/" rel="noopener noreferrer" target="_blank">塾の<wbr>分析ノート</a></nav>
     </div>
-    <div class="bottom"><span>© PIVOT&amp;QUEST Inc.</span><span>想いを言葉に。言葉を未来へ。</span></div>
+    <div class="bottom"><span>© PIVOT&amp;QUEST Inc.</span><span>想いを<wbr>言葉に。<wbr>言葉を<wbr>未来へ。</span></div>
   </div>
 </footer>
 </body>
