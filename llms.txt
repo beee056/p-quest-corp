@@ -18,7 +18,7 @@
 - 160名が同時に取り組む探究授業の企画・実施（年160名ずつ、累計640名）
 
 ## 会社情報
-- 会社名：株式会社PIVOT＆QUEST（PIVOT&QUEST Inc.）
+- 会社名：株式会社PIVOT&QUEST（PIVOT&QUEST Inc.）
 - 設立：2025年10月10日
 - 代表者：代表取締役 田邊 勇人（指導歴10年）
 - 所在地：茨城県つくば市
@@ -34,7 +34,7 @@
 - 会社概要・理念・事業の詳しい内容・相談できること・よくある質問：https://p-quest.com/company.html
 - 学校の方へ：https://p-quest.com/for-schools.html
 - LIGHTHOUSE：https://lp.p-quest.com/
-- ClassNavi：https://classnavi.p-quest.com/
+- ClassNavi：https://lp.classnavi.p-quest.com/
 - Scholar Compass：https://compass.p-quest.com/
 - 塾の分析ノート：https://juku.p-quest.com/
 - 代表のnote：https://note.com/veintiuno
