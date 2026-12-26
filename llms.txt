@@ -1,27 +1,38 @@
 # 株式会社PIVOT&QUEST（PIVOT&QUEST Inc.）
 
-> 茨城県つくば市の教育会社です。総合型選抜対策の専門塾「LIGHTHOUSE」の運営、学校の探究授業・キャリア教育の設計と実施、学校・塾向けの運営支援システム「ClassNavi」の開発を行っています。
+> 茨城県つくば市（筑波研究学園都市）の教育会社です。総合型選抜対策の専門塾「LIGHTHOUSE」の運営、学校の探究授業・キャリア教育の設計と実施、学校・塾向けの運営支援システム「ClassNavi」の開発を行っています。代表は田邊勇人（公開名：ちーず）です。
 
 ## 事業
-- 教育支援：総合型選抜対策専門塾 LIGHTHOUSE。自己分析、志望理由書・小論文の指導、面接対策、進路選択までの個別伴走
-- 学校支援：探究授業の設計、キャリア教育、進路指導、教員研修を学校ごとに設計・実施
-- システム開発：学校・塾向け運営支援システム ClassNavi（自社の教育現場で実践検証中）、英語学習のChrome拡張機能 SubLingo
-- メディア：塾の分析ノート。塾・学校の料金や仕組み、評判を公式情報をもとに整理し比較できるメディア
-- 企業支援：業務改善、仕組み化、採用・営業支援、人材育成・研修設計、AI活用支援（現場の業務・仕組み改善）
-- 制作支援 enDesign：Web・LP・動画・資料制作と、顧客に価値が届く集客・問い合わせ・予約などの導線設計。Web・LP制作：https://endesign.p-quest.com/。動画・資料制作は会社のお問い合わせフォームへ。
+- 教育支援：総合型選抜対策専門塾 LIGHTHOUSE。自己分析、志望理由書・小論文の指導、面接対策、進路選択までの個別伴走。https://lp.p-quest.com/
+- 学校支援：探究授業の設計、キャリア教育、進路指導、教員研修を学校ごとに設計・実施。https://p-quest.com/for-schools.html
+- システム開発：学校・塾向け運営支援システム ClassNavi（自社の教育現場で実践検証中）。https://lp.classnavi.p-quest.com/
+- 英語学習：Chrome拡張機能 SubLingo（二重字幕・単語解説）。https://p-quest.com/sublingo.html
+- メディア：塾の分析ノート。塾・学校の料金や仕組み、評判を公式情報をもとに整理し比較できるメディア。https://juku.p-quest.com/
+- 企業支援：業務改善、仕組み化、採用・営業支援、人材育成・研修設計、AI活用支援
+- 制作支援 enDesign：Web・LP・動画・資料制作と導線設計。https://endesign.p-quest.com/
 
 ## 実績（2026年12月時点の当社集計）
-- 合格実績：2022〜2027年で117件中97件合格（総合型選抜のほか、指定校推薦・一般選抜・IBなどを含む）
-- 慶應義塾大学SFC：6年連続で合格者を輩出
+- 合格実績：2022〜2027年度入試で受験117件中97件合格（総合型選抜のほか、指定校推薦・一般選抜・IBなどを含む）
+- 慶應義塾大学SFC：6年連続で合格者を輩出（2022〜2027年度入試）
 - 生徒・保護者からの口コミ評価：4.94／5（95件の平均）
-- 生徒約250名規模の教育現場の運営・授業設計、大学生チューター約40名の育成
-- 160名が同時に取り組む探究授業の企画・実施（年160名ずつ、累計640名）
+- 生徒約250名規模の教育現場の運営・授業設計、大学生チューター約40名の育成、指導歴10年
+- 学校の探究授業：2023〜2026年に各年160名、延べ640名の授業を企画・実施
+- ClassNavi自組織運用：約250名規模の教育現場で約8時間／月の業務削減（概算）
 
 ## 会社情報
 - 会社名：株式会社PIVOT&QUEST（PIVOT&QUEST Inc.）
 - 設立：2025年10月10日
-- 代表者：代表取締役 田邊 勇人（指導歴10年）
+- 代表者：代表取締役 田邊勇人（たなべ ゆうと、公開名：ちーず、指導歴10年）
 - 所在地：茨城県つくば市
+- 代表プロフィール：https://p-quest.com/profile.html
+- 会社概要：https://p-quest.com/company.html
+
+## 代表の発信
+- note：https://note.com/veintiuno
+- X：https://x.com/cheese_edu
+- YouTube（塾の分析ノート）：https://www.youtube.com/@cheese_edu0
+- Instagram：https://www.instagram.com/cheese_edu0/
+- Threads：https://www.threads.com/@cheese_edu0
 
 ## お問い合わせ
 - お問い合わせフォーム：https://forms.gle/o3NBaoy7CoT4KCFY7
@@ -31,9 +42,11 @@
 
 ## 主なページ
 - トップ：https://p-quest.com/
-- 会社概要・理念・事業の詳しい内容・相談できること・よくある質問：https://p-quest.com/company.html
+- 会社概要・理念・事業・よくある質問：https://p-quest.com/company.html
+- 代表プロフィール：https://p-quest.com/profile.html
 - 学校の方へ：https://p-quest.com/for-schools.html
+- 進路探究マップ：https://p-quest.com/shinro-map.html
+- SubLingo：https://p-quest.com/sublingo.html
 - LIGHTHOUSE：https://lp.p-quest.com/
 - ClassNavi：https://lp.classnavi.p-quest.com/
 - 塾の分析ノート：https://juku.p-quest.com/
-- 代表のnote：https://note.com/veintiuno
