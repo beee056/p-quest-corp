@@ -36,7 +36,10 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["Organization", "EducationalOrganization"],
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
       "@id": "https://p-quest.com/#organization",
       "name": "PIVOT&QUEST",
       "legalName": "株式会社PIVOT&QUEST",
@@ -79,7 +82,15 @@
         "email": "info@p-quest.com",
         "url": "https://forms.gle/o3NBaoy7CoT4KCFY7",
         "availableLanguage": "ja"
-      }
+      },
+      "subOrganization": [
+        {
+          "@type": "EducationalOrganization",
+          "@id": "https://lp.p-quest.com/#organization",
+          "name": "LIGHTHOUSE",
+          "url": "https://lp.p-quest.com/"
+        }
+      ]
     },
     {
       "@type": "WebSite",
