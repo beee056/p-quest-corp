@@ -328,6 +328,9 @@ body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict}
 @media (max-width:560px){.nav .logo span{font-size:16px}}
 /* 本文の数字と単位は、行をまたいで分けない (2026-12-27、phrase-build) */
 .pw-n{white-space:nowrap}
+.mobile-nav{display:none}
+.nav ul{gap:clamp(12px,1.6vw,26px);flex-wrap:wrap;justify-content:center}
+@media(max-width:980px){.nav{height:auto;min-height:68px;flex-wrap:wrap;gap:6px;padding:12px 0}.nav nav{display:none}.mobile-nav{display:block;flex-basis:100%}.mobile-nav summary{cursor:pointer;color:var(--pur);font-weight:700;font-size:13px;padding:6px 0;border-top:1px solid var(--line);line-height:1.5}.mobile-nav ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;font-size:12px;list-style:none;margin:0 0 8px;padding:0}.mobile-nav li a{display:block;padding:8px 5px;border:1px solid var(--line);text-align:center;background:#fbf8ef}}
 </style>
 <script defer src="/analytics.js"></script>
 <!-- seo-aio-1227 -->
@@ -386,8 +389,8 @@ body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict}
 <header>
   <div class="wrap nav">
     <a class="logo" href="./" aria-label="PIVOT&amp;QUEST トップへ"><span>PIVOT&amp;QUEST</span></a>
-    <nav aria-label="メインナビゲーション"><ul><li><a href="./#about"><span class="pw">私たちに<wbr>ついて</span></a></li><li><a href="./#services"><span class="pw">事業</span></a></li><li><a href="./#results"><span class="pw">実績</span></a></li><li><a href="./for-schools.html"><span class="pw">学校の<wbr>方へ</span></a></li><li><a href="./company.html"><span class="pw">会社概要</span></a></li></ul></nav>
-    <a class="btn p" href="./#contact">お問い合わせ</a>
+    <nav aria-label="メインナビゲーション"><ul><li><a href="./#services"><span class="pw">ご相談の<wbr>入口</span></a></li><li><a href="./#about"><span class="pw">私たちに<wbr>ついて</span></a></li><li><a href="./#results"><span class="pw">実績</span></a></li><li><a href="./for-schools.html"><span class="pw">学校の<wbr>方へ</span></a></li><li><a href="https://lp.classnavi.p-quest.com/" rel="noopener noreferrer" target="_blank"><span class="pw">塾運営者の<wbr>方へ</span></a></li><li><a href="./#partner"><span class="pw">企業・協業</span></a></li><li><a href="./company.html"><span class="pw">会社概要</span></a></li><li><a href="./profile.html"><span class="pw">代表プロフィール</span></a></li></ul></nav>
+    <a class="btn p" href="./#contact">お問い合わせ</a><details class="mobile-nav"><summary><span class="pw">メニュー</span></summary><ul><li><a href="./#services"><span class="pw">ご相談の<wbr>入口</span></a></li><li><a href="./#about"><span class="pw">私たちに<wbr>ついて</span></a></li><li><a href="./#results"><span class="pw">実績</span></a></li><li><a href="./for-schools.html"><span class="pw">学校の<wbr>方へ</span></a></li><li><a href="https://lp.classnavi.p-quest.com/" rel="noopener noreferrer" target="_blank"><span class="pw">塾運営者の<wbr>方へ</span></a></li><li><a href="./#partner"><span class="pw">企業・協業</span></a></li><li><a href="./company.html"><span class="pw">会社概要</span></a></li><li><a href="./profile.html"><span class="pw">代表プロフィール</span></a></li><li><a href="./#contact"><span class="pw">お問い合わせ</span></a></li></ul></details>
   </div>
 </header>
 <main id="main">
