@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<title>shot</title><style>
+html,body{margin:0;background:#888;overflow:hidden}
+#cols{display:flex;gap:0;align-items:flex-start}
+.col{overflow:hidden;position:relative;flex:none;background:#fff}
+.col iframe{border:0;position:absolute;left:0;transform-origin:0 0}
+</style></head><body><div id="cols"></div><script>
+// ?p=a&w=1440&s=0.5&cols=2&i=0  -> shows slices [i*cols .. i*cols+cols-1] of the page, each sliceH tall
+const q=new URLSearchParams(location.search);
+const p=q.get('p')||'a', W=+q.get('w')||1440, S=+q.get('s')||0.5, N=+q.get('cols')||2, I=+q.get('i')||0;
+const VH=+q.get('vh')||window.innerHeight;
+const sliceH=Math.floor(VH/S);
+const cols=document.getElementById('cols');
+let H=0;
+function make(k){const d=document.createElement('div');d.className='col';d.style.width=(W*S)+'px';d.style.height=VH+'px';
+ const f=document.createElement('iframe');f.src=p+'.html';f.style.width=W+'px';f.style.height='4000px';
+ f.style.transform='scale('+S+')';f.style.top=(-(I*N+k)*sliceH*S)+'px';d.appendChild(f);cols.appendChild(d);
+ f.addEventListener('load',()=>{const doc=f.contentDocument;(doc.fonts?doc.fonts.ready:Promise.resolve()).then(()=>{setTimeout(()=>{
+   const h=doc.documentElement.scrollHeight;f.style.height=h+'px';H=h;document.title='H='+h+' slices='+Math.ceil(h/sliceH)+' sliceH='+sliceH;},400)})});}
+for(let k=0;k<N;k++)make(k);
+</script></body></html>
