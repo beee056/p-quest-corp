@@ -16,6 +16,6 @@ function make(k){const d=document.createElement('div');d.className='col';d.style
  const f=document.createElement('iframe');f.src=p+'.html';f.style.width=W+'px';f.style.height='4000px';
  f.style.transform='scale('+S+')';f.style.top=(-(I*N+k)*sliceH*S)+'px';d.appendChild(f);cols.appendChild(d);
  f.addEventListener('load',()=>{const doc=f.contentDocument;(doc.fonts?doc.fonts.ready:Promise.resolve()).then(()=>{setTimeout(()=>{
-   const h=doc.documentElement.scrollHeight;f.style.height=h+'px';H=h;document.title='H='+h+' slices='+Math.ceil(h/sliceH)+' sliceH='+sliceH;},400)})});}
+   const h=doc.documentElement.scrollHeight;f.style.height=h+'px';H=h;document.title='H='+h+' slices='+Math.ceil(h/sliceH)+' sliceH='+sliceH;document.body.setAttribute('data-h',h);},400)})});}
 for(let k=0;k<N;k++)make(k);
 </script></body></html>
